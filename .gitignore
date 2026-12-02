@@ -1,0 +1,23 @@
+﻿# Ambiente virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados brutos e processados
+data/raw/*
+data/processed/*
+
+# Arquivos de ambiente
+.env
+
+# Configurações locais
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

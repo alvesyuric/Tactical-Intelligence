@@ -48,4 +48,4 @@ def fetch_competitions():
 
 
 if __name__ == "__main__":
-    fetch_competitions()    
+    fetch_competitions()        

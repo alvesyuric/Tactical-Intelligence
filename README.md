@@ -1,3 +1,6 @@
+Como o Bayer Leverkusen organiza sua construção ofensiva e quais jogadores são fundamentais para fazer a bola avançar pelo campo?
+
+
 # Tactical Intelligence
 
 ## About

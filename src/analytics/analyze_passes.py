@@ -39,6 +39,7 @@ def extract_passes(events):
         passes.append({
             "team": event.get("team", {}).get("name"),
             "player": event.get("player", {}).get("name"),
+            "period": event.get("period"),
             "recipient": pass_data.get(
                 "recipient", {}
             ).get("name"),

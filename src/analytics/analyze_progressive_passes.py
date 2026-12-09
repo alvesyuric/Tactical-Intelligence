@@ -1,7 +1,9 @@
-
-import pandas as pd
-import numpy as np
 from pathlib import Path
+
+import matplotlib.pyplot as plt
+import pandas as pd
+from matplotlib.lines import Line2D
+from mplsoccer import Pitch
 
 
 # ============================================================
@@ -10,49 +12,30 @@ from pathlib import Path
 
 MATCH_ID = 3895232
 TEAM = "Bayer Leverkusen"
-PERIOD = 1
-
-# Coordenadas do centro do gol adversário
-GOAL_X = 120
-GOAL_Y = 40
-
-# Limites de progressão em unidades aproximadas
-THRESHOLD_OWN_HALF = 12
-THRESHOLD_CROSSING_HALF = 6
-THRESHOLD_OPPONENT_HALF = 3
-
 
 INPUT_PATH = Path(
-    f"data/processed/passes_{MATCH_ID}.csv"
-)
-
-OUTPUT_PATH = Path(
     f"data/processed/progressive_passes_{MATCH_ID}.csv"
 )
 
-PLAYER_OUTPUT_PATH = Path(
-    f"data/processed/progressive_passes_players_{MATCH_ID}.csv"
+OUTPUT_PATH = Path(
+    f"data/processed/progressive_pass_map_{MATCH_ID}.png"
 )
+
+COLOR_FORWARD = "#3985D6"   # avançou no eixo X
+COLOR_LATERAL = "#F28C28"   # progressivo pelo critério, sem avanço em X
 
 
 # ============================================================
-# CARREGAMENTO DOS DADOS
+# CARREGAMENTO
 # ============================================================
 
 def load_data():
+    """Carrega os passes progressivos e calcula o avanço em X."""
 
     df = pd.read_csv(INPUT_PATH)
 
     required_columns = [
-        "team",
-        "player",
-        "recipient",
-        "period",
-        "pass_outcome",
-        "start_x",
-        "start_y",
-        "end_x",
-        "end_y"
+        "player", "start_x", "start_y", "end_x", "end_y"
     ]
 
     missing = [
@@ -61,224 +44,152 @@ def load_data():
     ]
 
     if missing:
-        raise ValueError(
-            f"Colunas ausentes no CSV: {missing}"
-        )
+        raise ValueError(f"Colunas ausentes no CSV: {missing}")
 
-    # Filtra equipe e período
-    df = df[
-        (df["team"] == TEAM) &
-        (df["period"] == PERIOD)
-    ].copy()
+    if "team" in df.columns:
+        df = df[df["team"] == TEAM]
 
-    # Mantém apenas passes completos
-    df = df[
-        df["pass_outcome"].isna()
-    ].copy()
+    df = df.dropna(subset=required_columns).copy()
 
-    # Remove passes sem coordenadas
-    df = df.dropna(
-        subset=[
-            "start_x",
-            "start_y",
-            "end_x",
-            "end_y"
+    df["x_gain"] = df["end_x"] - df["start_x"]
+    df["advances_x"] = df["x_gain"] > 0
+
+    return df
+
+
+# ============================================================
+# DIAGNÓSTICO
+# ============================================================
+
+def print_diagnostics(df):
+
+    total = len(df)
+    forward = int(df["advances_x"].sum())
+    lateral = total - forward
+
+    print("\nDIAGNÓSTICO DOS PASSES PROGRESSIVOS")
+    print("=" * 60)
+    print(f"Total: {total}")
+    print(f"Com avanço no eixo X (azul): {forward}")
+    print(f"Sem avanço no eixo X (laranja): {lateral}")
+
+    if total:
+        print(f"Percentual laranja: {lateral / total * 100:.2f}%")
+
+    if lateral:
+        columns = [
+            column for column in
+            ["player", "minute", "second",
+             "start_x", "start_y", "end_x", "end_y", "x_gain"]
+            if column in df.columns
         ]
-    ).copy()
 
-    return df
-
-
-# ============================================================
-# CÁLCULO DA DISTÂNCIA ATÉ O GOL
-# ============================================================
-
-def calculate_goal_distance(x, y):
-
-    return np.sqrt(
-        (GOAL_X - x) ** 2 +
-        (GOAL_Y - y) ** 2
-    )
-
-
-# ============================================================
-# IDENTIFICAÇÃO DOS PASSES PROGRESSIVOS
-# ============================================================
-
-def classify_progressive_passes(df):
-
-    df = df.copy()
-
-    # Distância da origem até o gol
-    df["start_goal_distance"] = calculate_goal_distance(
-        df["start_x"],
-        df["start_y"]
-    )
-
-    # Distância do destino até o gol
-    df["end_goal_distance"] = calculate_goal_distance(
-        df["end_x"],
-        df["end_y"]
-    )
-
-    # Quanto o passe aproximou a bola do gol
-    df["progression"] = (
-        df["start_goal_distance"] -
-        df["end_goal_distance"]
-    )
-
-    # Define o limite de progressão para cada passe
-    df["required_progression"] = np.select(
-        [
-            (df["start_x"] < 60) &
-            (df["end_x"] < 60),
-
-            (df["start_x"] < 60) &
-            (df["end_x"] >= 60),
-
-            (df["start_x"] >= 60) &
-            (df["end_x"] >= 60)
-        ],
-        [
-            THRESHOLD_OWN_HALF,
-            THRESHOLD_CROSSING_HALF,
-            THRESHOLD_OPPONENT_HALF
-        ],
-        default=np.inf
-    )
-
-    # Classifica os passes progressivos
-    df["is_progressive"] = (
-        df["progression"] >= df["required_progression"]
-    )
-
-    return df
-
-
-# ============================================================
-# ESTATÍSTICAS POR JOGADOR
-# ============================================================
-
-def calculate_player_statistics(df):
-
-    statistics = (
-        df.groupby("player")
-        .agg(
-            completed_passes=("player", "size"),
-            progressive_passes=("is_progressive", "sum")
+        print("\nPASSES SEM AVANÇO NO EIXO X")
+        print("-" * 60)
+        print(
+            df.loc[~df["advances_x"], columns]
+            .round(1)
+            .to_string(index=False)
         )
+
+    print("\nAVANÇO MÉDIO EM X (apenas passes azuis)")
+    print("-" * 60)
+    print(round(df.loc[df["advances_x"], "x_gain"].mean(), 2))
+
+
+# ============================================================
+# VISUALIZAÇÃO
+# ============================================================
+
+def plot_map(df):
+
+    pitch = Pitch(
+        pitch_type="statsbomb",
+        pitch_color="#f8fafc",
+        line_color="#64748b"
     )
 
-    statistics["progressive_rate"] = (
-        statistics["progressive_passes"] /
-        statistics["completed_passes"] * 100
-    )
+    fig, ax = pitch.draw(figsize=(14, 9))
 
-    progressive_only = df[
-        df["is_progressive"]
+    for advances_x, color in [
+        (True, COLOR_FORWARD),
+        (False, COLOR_LATERAL)
+    ]:
+        subset = df[df["advances_x"] == advances_x]
+
+        if subset.empty:
+            continue
+
+        pitch.arrows(
+            subset["start_x"], subset["start_y"],
+            subset["end_x"], subset["end_y"],
+            ax=ax,
+            color=color,
+            width=2,
+            headwidth=4,
+            headlength=4,
+            alpha=0.8,
+            zorder=3
+        )
+
+        pitch.scatter(
+            subset["start_x"], subset["start_y"],
+            ax=ax,
+            s=25,
+            color=color,
+            edgecolors="white",
+            linewidths=0.8,
+            zorder=4
+        )
+
+    legend_items = [
+        Line2D([0], [0], color=COLOR_FORWARD, lw=3,
+               label="Progressivo com avanço em X"),
+        Line2D([0], [0], color=COLOR_LATERAL, lw=3,
+               label="Progressivo sem avanço em X"),
     ]
 
-    average_progression = (
-        progressive_only.groupby("player")["progression"]
-        .mean()
-        .rename("average_progression")
+    ax.legend(
+        handles=legend_items,
+        loc="lower center",
+        bbox_to_anchor=(0.5, -0.06),
+        ncol=2,
+        frameon=False,
+        fontsize=10
     )
 
-    statistics = statistics.join(
-        average_progression
+    fig.suptitle(
+        f"{TEAM} | Passes Progressivos",
+        fontsize=18,
+        fontweight="bold",
+        y=0.98
     )
 
-    statistics["average_progression"] = (
-        statistics["average_progression"].fillna(0)
+    ax.set_title(
+        f"Primeiro tempo | {len(df)} passes | "
+        "Ataque da esquerda para a direita",
+        fontsize=11,
+        pad=12
     )
 
-    statistics = statistics.sort_values(
-        "progressive_passes",
-        ascending=False
-    )
+    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
 
-    return statistics
+    plt.savefig(OUTPUT_PATH, dpi=300, bbox_inches="tight")
 
+    print(f"\nVisualização salva em: {OUTPUT_PATH}")
 
-# ============================================================
-# EXECUÇÃO PRINCIPAL
-# ============================================================
+    plt.show()
+
 
 def main():
 
     df = load_data()
 
     if df.empty:
-        raise ValueError(
-            "Nenhum passe completo encontrado."
-        )
+        raise ValueError("Nenhum passe progressivo encontrado.")
 
-    # Classificação
-    df = classify_progressive_passes(df)
-
-    # Separa passes progressivos
-    progressive = df[
-        df["is_progressive"]
-    ].copy()
-
-    # Estatísticas individuais
-    player_statistics = calculate_player_statistics(df)
-
-    # Salva os arquivos
-    OUTPUT_PATH.parent.mkdir(
-        parents=True,
-        exist_ok=True
-    )
-
-    progressive.to_csv(
-        OUTPUT_PATH,
-        index=False,
-        encoding="utf-8-sig"
-    )
-
-    player_statistics.to_csv(
-        PLAYER_OUTPUT_PATH,
-        encoding="utf-8-sig"
-    )
-
-    # --------------------------------------------------------
-    # RESULTADOS
-    # --------------------------------------------------------
-
-    total_passes = len(df)
-    total_progressive = len(progressive)
-
-    percentage = (
-        total_progressive / total_passes * 100
-    )
-
-    print("\nTACTICAL INTELLIGENCE")
-    print("=" * 65)
-    print("PROGRESSIVE PASS ANALYZER")
-    print("=" * 65)
-
-    print(f"Equipe: {TEAM}")
-    print(f"Período: {PERIOD}")
-
-    print("\nRESULTADO GERAL")
-    print("-" * 65)
-
-    print(f"Passes completos: {total_passes}")
-    print(f"Passes progressivos: {total_progressive}")
-    print(f"Percentual progressivo: {percentage:.2f}%")
-
-    print("\nRANKING DE JOGADORES")
-    print("-" * 65)
-
-    print(
-        player_statistics.round(2).to_string()
-    )
-
-    print("\nARQUIVOS GERADOS")
-    print("-" * 65)
-
-    print(OUTPUT_PATH)
-    print(PLAYER_OUTPUT_PATH)
+    print_diagnostics(df)
+    plot_map(df)
 
 
 if __name__ == "__main__":

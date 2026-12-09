@@ -55,7 +55,12 @@ def extract_passes(events):
             "end_y": end_location[1],
             "play_pattern": event.get(
                 "play_pattern", {}
-            ).get("name")
+            ).get("name"),
+            # Tipo do passe: Corner, Throw-in, Goal Kick, Free Kick...
+            # Passe sem tipo registrado é jogo corrido
+            "pass_type": pass_data.get(
+                "type", {}
+            ).get("name", "Open Play")
         })
 
     return pd.DataFrame(passes)

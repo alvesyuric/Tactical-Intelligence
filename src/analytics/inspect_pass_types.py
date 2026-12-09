@@ -62,6 +62,12 @@ def main():
 
     progressive = pd.read_csv(PROGRESSIVE_PATH)
 
+    # Evita colunas duplicadas (minute_x / minute_y) no cruzamento
+    progressive = progressive.drop(
+        columns=["minute", "second"],
+        errors="ignore"
+    )
+
     for column in ["start_x", "start_y", "end_x", "end_y"]:
         progressive[column] = progressive[column].round(1)
 
@@ -80,12 +86,14 @@ def main():
         .to_string()
     )
 
-    set_pieces = merged[
-        merged["pass_type"].notna() &
-        (merged["pass_type"] != "Open Play")
+    # Recovery e Interception são jogo corrido
+    dead_ball_types = [
+        "Corner", "Throw-in", "Free Kick", "Goal Kick", "Kick Off"
     ]
 
-    print("\nPASSES PROGRESSIVOS QUE NÃO SÃO JOGO CORRIDO")
+    set_pieces = merged[merged["pass_type"].isin(dead_ball_types)]
+
+    print("\nPASSES PROGRESSIVOS DE BOLA PARADA")
     print("-" * 60)
     print(
         set_pieces[[

@@ -1,4 +1,3 @@
-
 import pandas as pd
 import numpy as np
 from pathlib import Path
@@ -20,6 +19,17 @@ GOAL_Y = 40
 THRESHOLD_OWN_HALF = 12
 THRESHOLD_CROSSING_HALF = 6
 THRESHOLD_OPPONENT_HALF = 3
+
+# Tipos de passe considerados bola parada.
+# Recovery e Interception são jogo corrido (passe logo após
+# uma recuperação ou interceptação de bola).
+DEAD_BALL_TYPES = [
+    "Corner",
+    "Throw-in",
+    "Free Kick",
+    "Goal Kick",
+    "Kick Off"
+]
 
 
 INPUT_PATH = Path(
@@ -49,6 +59,7 @@ def load_data():
         "recipient",
         "period",
         "pass_outcome",
+        "pass_type",
         "start_x",
         "start_y",
         "end_x",
@@ -62,7 +73,9 @@ def load_data():
 
     if missing:
         raise ValueError(
-            f"Colunas ausentes no CSV: {missing}"
+            f"Colunas ausentes no CSV: {missing}. "
+            "Execute novamente src/analytics/analyze_passes.py "
+            "para regenerar o CSV de passes."
         )
 
     # Filtra equipe e período
@@ -152,6 +165,13 @@ def classify_progressive_passes(df):
         df["progression"] >= df["required_progression"]
     )
 
+    # Separa jogo corrido de bola parada
+    df["play_category"] = np.where(
+        df["pass_type"].isin(DEAD_BALL_TYPES),
+        "Dead Ball",
+        "Open Play"
+    )
+
     return df
 
 
@@ -193,7 +213,7 @@ def calculate_player_statistics(df):
     )
 
     statistics = statistics.sort_values(
-        "progressive_passes",
+        ["progressive_passes", "progressive_rate"],
         ascending=False
     )
 
@@ -216,13 +236,26 @@ def main():
     # Classificação
     df = classify_progressive_passes(df)
 
-    # Separa passes progressivos
+    # Todos os passes progressivos (as duas categorias)
     progressive = df[
         df["is_progressive"]
     ].copy()
 
-    # Estatísticas individuais
-    player_statistics = calculate_player_statistics(df)
+    # Divisão por categoria
+    open_play = df[
+        df["play_category"] == "Open Play"
+    ]
+
+    open_play_progressive = progressive[
+        progressive["play_category"] == "Open Play"
+    ]
+
+    dead_ball_progressive = progressive[
+        progressive["play_category"] == "Dead Ball"
+    ]
+
+    # Estatísticas individuais: somente jogo corrido
+    player_statistics = calculate_player_statistics(open_play)
 
     # Salva os arquivos
     OUTPUT_PATH.parent.mkdir(
@@ -245,13 +278,6 @@ def main():
     # RESULTADOS
     # --------------------------------------------------------
 
-    total_passes = len(df)
-    total_progressive = len(progressive)
-
-    percentage = (
-        total_progressive / total_passes * 100
-    )
-
     print("\nTACTICAL INTELLIGENCE")
     print("=" * 65)
     print("PROGRESSIVE PASS ANALYZER")
@@ -260,14 +286,42 @@ def main():
     print(f"Equipe: {TEAM}")
     print(f"Período: {PERIOD}")
 
-    print("\nRESULTADO GERAL")
+    print("\nVERIFICAÇÃO (todos os passes completos)")
     print("-" * 65)
+    print(f"Passes completos: {len(df)}")
+    print(f"Passes progressivos: {len(progressive)}")
+    print(
+        f"Percentual progressivo: "
+        f"{len(progressive) / len(df) * 100:.2f}%"
+    )
 
-    print(f"Passes completos: {total_passes}")
-    print(f"Passes progressivos: {total_progressive}")
-    print(f"Percentual progressivo: {percentage:.2f}%")
+    print("\nRESULTADO — JOGO CORRIDO (métrica principal)")
+    print("-" * 65)
+    print(f"Passes completos: {len(open_play)}")
+    print(f"Passes progressivos: {len(open_play_progressive)}")
+    print(
+        f"Percentual progressivo: "
+        f"{len(open_play_progressive) / len(open_play) * 100:.2f}%"
+    )
 
-    print("\nRANKING DE JOGADORES")
+    print("\nPASSES PROGRESSIVOS DE BOLA PARADA")
+    print("-" * 65)
+    print(f"Quantidade: {len(dead_ball_progressive)}")
+
+    if not dead_ball_progressive.empty:
+        columns = [
+            "player", "minute", "second", "pass_type",
+            "start_x", "start_y", "end_x", "end_y", "progression"
+        ]
+
+        print(
+            dead_ball_progressive
+            .sort_values(["minute", "second"])[columns]
+            .round(1)
+            .to_string(index=False)
+        )
+
+    print("\nRANKING DE JOGADORES — JOGO CORRIDO")
     print("-" * 65)
 
     print(

@@ -1,0 +1,1167 @@
+﻿team,player,period,recipient,minute,second,pass_length,pass_outcome,start_x,start_y,end_x,end_y,play_pattern,pass_type
+Bayern Munich,Leroy Sané,1,Manuel Neuer,0,0,33.792454,,61.0,40.1,27.8,46.4,From Kick Off,Kick Off
+Bayern Munich,Manuel Neuer,1,,0,5,58.178432,Incomplete,27.8,47.6,83.5,64.4,From Kick Off,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Florian Wirtz,0,8,16.06051,Incomplete,36.6,15.7,50.1,7.0,From Kick Off,Recovery
+Bayern Munich,Dayotchanculle Upamecano,1,Manuel Neuer,0,13,38.8856,,55.6,78.6,24.1,55.8,From Kick Off,Open Play
+Bayern Munich,Manuel Neuer,1,Min Jae Kim,0,16,42.138462,,24.0,56.2,40.2,17.3,From Kick Off,Open Play
+Bayern Munich,Min Jae Kim,1,Manuel Neuer,0,19,35.80754,,39.1,14.3,12.8,38.6,From Kick Off,Open Play
+Bayern Munich,Manuel Neuer,1,,0,21,52.363537,Incomplete,11.6,35.4,62.9,24.9,From Kick Off,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Josip Stanišić,0,27,13.231024,,56.7,59.6,49.2,70.5,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Piero Martín Hincapié Reyna,0,30,43.950996,,49.2,70.5,38.0,28.0,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Robert Andrich,0,32,9.042677,,39.7,29.5,44.6,37.1,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,1,Piero Martín Hincapié Reyna,0,35,20.940392,,47.7,33.5,49.0,12.6,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Robert Andrich,0,40,7.9630394,,63.8,4.2,57.3,8.8,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,1,Florian Wirtz,0,42,13.24009,,55.9,9.1,60.8,21.4,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Piero Martín Hincapié Reyna,0,43,17.442764,,58.3,18.5,65.9,2.8,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Alejandro Grimaldo García,0,44,9.042677,Incomplete,66.8,2.6,71.2,10.5,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Leroy Sané,0,46,1.8,Incomplete,56.6,74.5,56.6,72.7,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Piero Martín Hincapié Reyna,0,48,3.764306,,60.8,8.0,63.7,5.6,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Alejandro Grimaldo García,0,49,23.135471,Incomplete,65.2,5.6,88.2,3.1,Regular Play,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Manuel Neuer,0,52,29.033085,,31.9,77.0,12.5,55.4,Regular Play,Recovery
+Bayern Munich,Manuel Neuer,1,Harry Kane,0,54,62.65469,Incomplete,11.6,58.0,74.1,62.4,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,1,8,16.900888,,56.8,80.0,41.0,74.0,From Throw In,Throw-in
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,1,12,15.344706,,41.0,71.5,32.1,59.0,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,1,17,13.928389,,38.5,54.2,45.9,66.0,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Leroy Sané,1,20,15.020653,,52.7,65.5,67.6,63.6,From Throw In,Open Play
+Bayern Munich,Leroy Sané,1,Dayotchanculle Upamecano,1,21,17.497715,,66.4,63.0,50.0,69.1,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,1,24,32.24562,,50.0,69.1,35.3,40.4,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Min Jae Kim,1,27,28.611187,,35.8,31.3,53.6,8.9,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,1,Sacha Boey,1,29,15.561812,,53.4,8.9,67.8,3.0,From Throw In,Open Play
+Bayern Munich,Sacha Boey,1,Min Jae Kim,1,33,28.461378,,63.8,1.7,37.9,13.5,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,1,Eric Dier,1,36,14.588009,,30.5,20.3,32.1,34.8,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Sacha Boey,1,41,82.29423,Out,41.5,35.4,120.0,10.7,From Throw In,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Lukáš Hrádecký,2,4,3.6055512,,5.7,33.5,5.9,37.1,From Goal Kick,Goal Kick
+Bayer Leverkusen,Lukáš Hrádecký,1,Amine Adli,2,7,58.8555,Incomplete,7.4,40.9,65.5,31.5,From Goal Kick,Open Play
+Bayern Munich,Eric Dier,1,Leroy Sané,2,10,16.668833,,54.6,48.6,70.3,54.2,Regular Play,Recovery
+Bayern Munich,Leroy Sané,1,Noussair Mazraoui,2,13,8.731552,,65.0,60.6,56.8,63.6,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,Aleksandar Pavlović,2,14,7.694154,,56.8,63.6,60.4,56.8,Regular Play,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Eric Dier,2,16,17.325415,,57.4,58.0,41.3,51.6,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Manuel Neuer,2,18,18.613167,,30.5,50.0,13.6,42.2,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,1,Eric Dier,2,21,18.909521,,13.1,42.2,12.5,61.1,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,2,24,26.515844,,15.3,64.6,37.5,79.1,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Aleksandar Pavlović,2,26,21.148287,,37.5,79.1,48.1,60.8,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Jonathan Tah,2,30,11.34372,,57.5,29.9,46.3,28.1,Regular Play,Recovery
+Bayer Leverkusen,Jonathan Tah,1,Nathan Tella,2,31,21.137644,,47.1,28.1,64.9,39.5,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Sacha Boey,2,34,26.809141,,43.8,46.8,49.0,20.5,Regular Play,Recovery
+Bayern Munich,Sacha Boey,1,Harry Kane,2,39,10.6,,60.4,11.1,69.4,16.7,Regular Play,Open Play
+Bayern Munich,Harry Kane,1,Min Jae Kim,2,41,12.80039,,62.4,17.9,49.7,19.5,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,1,Eric Dier,2,43,18.254314,,47.8,20.9,40.9,37.8,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Min Jae Kim,2,45,19.815397,,41.8,31.6,49.4,13.3,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,1,Harry Kane,2,46,10.7912,,49.4,13.3,58.8,8.0,Regular Play,Open Play
+Bayern Munich,Harry Kane,1,Leroy Sané,2,49,46.68062,Incomplete,57.2,10.4,94.4,38.6,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,1,,2,57,18.965494,Out,15.0,60.4,17.5,79.2,Regular Play,Open Play
+Bayern Munich,Sacha Boey,1,Jamal Musiala,3,9,11.360018,,102.6,0.1,107.8,10.2,From Throw In,Throw-in
+Bayern Munich,Jamal Musiala,1,Sacha Boey,3,10,3.8118236,,105.4,6.1,105.1,2.3,From Throw In,Open Play
+Bayern Munich,Sacha Boey,1,Jamal Musiala,3,12,2.4839485,,105.1,2.3,103.2,3.9,From Throw In,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Nathan Tella,3,29,16.222515,Incomplete,27.8,80.0,43.2,74.9,From Throw In,Throw-in
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Amine Adli,3,32,27.029613,Incomplete,21.3,74.1,47.7,68.3,From Throw In,Recovery
+Bayern Munich,Aleksandar Pavlović,1,Min Jae Kim,3,34,6.670832,,72.4,11.8,70.9,5.3,Regular Play,Recovery
+Bayern Munich,Min Jae Kim,1,Leroy Sané,3,36,38.01184,,66.4,6.7,80.5,42.0,Regular Play,Open Play
+Bayern Munich,Leroy Sané,1,Noussair Mazraoui,3,37,9.734988,,80.5,42.0,72.4,47.4,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,3,40,13.106106,,75.2,51.6,63.6,45.5,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,3,45,26.25281,,83.7,56.0,107.3,67.5,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,Jamal Musiala,3,49,7.752419,,108.3,64.1,109.2,56.4,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Granit Xhaka,3,54,8.736132,,19.1,27.5,16.7,35.9,Regular Play,Recovery
+Bayer Leverkusen,Granit Xhaka,1,Amine Adli,3,54,7.3239336,,17.0,34.9,23.0,30.7,Regular Play,Open Play
+Bayer Leverkusen,Amine Adli,1,Florian Wirtz,3,55,6.43506,,24.3,31.5,27.8,26.1,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Amine Adli,3,56,6.484597,Incomplete,27.8,26.1,34.0,28.0,Regular Play,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Eric Dier,3,57,23.22068,,87.1,58.0,64.3,53.6,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Min Jae Kim,4,0,31.693848,,64.6,49.0,68.1,17.5,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,1,Sacha Boey,4,4,11.320777,,67.0,9.6,76.6,3.6,Regular Play,Open Play
+Bayern Munich,Sacha Boey,1,Leon Goretzka,4,21,4.816638,,79.1,3.1,75.5,6.3,From Free Kick,Free Kick
+Bayern Munich,Leon Goretzka,1,Eric Dier,4,23,36.141113,,74.9,7.2,55.2,37.5,From Free Kick,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,4,25,21.01547,,56.0,40.0,70.3,55.4,From Free Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,4,30,24.113897,,77.6,68.2,56.8,56.0,From Free Kick,Open Play
+Bayern Munich,Eric Dier,1,Leon Goretzka,4,32,13.0,,57.6,55.0,64.2,43.8,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,1,Dayotchanculle Upamecano,4,38,16.68832,,64.8,62.2,67.3,78.7,From Free Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Leon Goretzka,4,40,15.171684,,67.2,78.6,59.9,65.3,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,1,Dayotchanculle Upamecano,4,46,22.720036,,56.4,51.0,60.2,73.4,From Free Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Aleksandar Pavlović,4,52,13.7,,63.6,65.3,63.6,51.6,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Leon Goretzka,4,53,7.1589108,,63.6,51.6,57.1,54.6,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,1,Eric Dier,4,55,22.970633,,57.1,54.6,51.2,32.4,From Free Kick,Open Play
+Bayern Munich,Eric Dier,1,Min Jae Kim,5,1,36.72288,,57.2,33.8,79.6,4.7,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,1,Sacha Boey,5,4,7.7162166,,79.6,4.7,86.9,2.2,From Free Kick,Open Play
+Bayern Munich,Sacha Boey,1,Jamal Musiala,5,7,4.3737855,,84.5,3.1,85.3,7.4,From Free Kick,Open Play
+Bayern Munich,Jamal Musiala,1,Sacha Boey,5,8,9.57549,,85.3,7.5,75.8,6.3,From Free Kick,Open Play
+Bayern Munich,Sacha Boey,1,Aleksandar Pavlović,5,10,7.805767,,75.8,6.3,76.1,14.1,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Eric Dier,5,11,14.342245,,76.1,14.3,61.8,13.2,From Free Kick,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,5,14,34.60925,,61.6,16.2,62.4,50.8,From Free Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,5,16,18.44912,,65.1,57.2,72.5,74.1,From Free Kick,Open Play
+Bayern Munich,Noussair Mazraoui,1,Leroy Sané,5,18,15.220053,,72.2,73.1,86.1,66.9,From Free Kick,Open Play
+Bayern Munich,Leroy Sané,1,Noussair Mazraoui,5,20,7.376313,,84.5,67.7,86.5,74.8,From Free Kick,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Florian Wirtz,5,35,27.567009,,29.0,0.1,46.5,21.4,From Throw In,Throw-in
+Bayern Munich,Aleksandar Pavlović,1,Noussair Mazraoui,5,41,9.654015,,57.6,56.2,65.0,62.4,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,5,44,15.9803,,66.2,74.1,50.3,75.7,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,5,46,24.52305,,43.2,74.1,36.9,50.4,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Harry Kane,5,53,60.769238,Incomplete,43.8,41.1,104.5,38.2,Regular Play,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Edmond Fayçal Tapsoba,5,56,16.36704,,15.4,41.9,28.2,52.1,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Josip Stanišić,6,1,17.917868,,30.4,55.6,40.5,70.4,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Edmond Fayçal Tapsoba,6,3,13.875518,,36.4,66.6,22.7,64.4,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Lukáš Hrádecký,6,5,16.240997,,20.8,63.6,7.7,54.0,Regular Play,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Amine Adli,6,6,52.85641,Incomplete,5.9,55.1,58.5,60.3,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,,6,10,2.6172504,Incomplete,61.6,19.8,64.2,19.5,Regular Play,Recovery
+Bayern Munich,Eric Dier,1,Noussair Mazraoui,6,12,17.69209,,64.0,28.8,61.4,46.3,Regular Play,Recovery
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,6,14,8.127115,,59.6,47.4,51.9,44.8,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,6,19,13.13659,,55.4,49.6,45.3,41.2,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Aleksandar Pavlović,6,23,8.658522,,47.6,42.5,56.0,44.6,Regular Play,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Leon Goretzka,6,25,13.616534,,56.0,44.6,50.6,32.1,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,1,Eric Dier,6,26,12.229881,,50.0,36.5,39.4,42.6,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,6,30,21.893606,,41.5,44.1,49.7,64.4,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Harry Kane,6,33,16.03122,,54.6,69.0,68.0,60.2,Regular Play,Open Play
+Bayern Munich,Harry Kane,1,Dayotchanculle Upamecano,6,34,8.0062475,,64.3,63.8,56.4,62.5,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Leon Goretzka,6,36,14.455449,,52.7,58.6,56.3,44.6,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,1,Min Jae Kim,6,38,34.440094,,55.4,41.1,63.8,7.7,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,1,Sacha Boey,6,42,50.99892,Out,69.2,2.2,120.0,6.7,Regular Play,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Edmond Fayçal Tapsoba,7,3,16.424677,,5.9,39.5,6.8,55.9,From Goal Kick,Goal Kick
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Josip Stanišić,7,5,13.829317,,7.7,60.0,13.4,72.6,From Goal Kick,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Edmond Fayçal Tapsoba,7,9,18.973665,,21.8,74.0,3.8,68.0,From Goal Kick,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Amine Adli,7,11,68.30791,Incomplete,7.3,68.6,65.9,33.5,From Goal Kick,Open Play
+Bayern Munich,Noussair Mazraoui,1,Eric Dier,7,17,13.277425,,54.2,46.6,49.2,34.3,Regular Play,Recovery
+Bayern Munich,Eric Dier,1,Leon Goretzka,7,24,12.576566,,51.2,36.7,63.6,34.6,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,1,Min Jae Kim,7,26,18.938057,,62.0,31.8,60.8,12.9,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,1,Jamal Musiala,7,28,6.708204,,61.0,12.6,67.0,9.6,Regular Play,Open Play
+Bayern Munich,Jamal Musiala,1,Eric Dier,7,32,21.455303,,68.6,15.3,50.3,26.5,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,7,34,35.469563,,49.7,30.2,63.2,63.0,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Leroy Sané,7,38,15.132746,Incomplete,72.8,74.1,87.8,76.1,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Amine Adli,7,39,12.212289,,32.3,4.0,44.0,7.5,Regular Play,Interception
+Bayer Leverkusen,Amine Adli,1,Granit Xhaka,7,43,20.238825,,48.5,1.4,45.4,21.4,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Jonathan Tah,7,45,13.652839,,42.4,21.7,28.8,22.9,Regular Play,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Edmond Fayçal Tapsoba,7,47,27.536339,,29.0,22.9,25.4,50.2,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Robert Andrich,7,51,23.04105,,28.2,54.3,42.2,36.0,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,1,Florian Wirtz,7,54,7.874643,,40.3,41.7,45.4,47.7,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Robert Andrich,7,55,6.203225,,47.6,49.4,41.8,51.6,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,1,Nathan Tella,7,56,30.492622,Incomplete,43.3,54.8,71.5,66.4,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,1,Sacha Boey,7,57,10.897706,,48.6,13.7,56.6,6.3,Regular Play,Interception
+Bayern Munich,Sacha Boey,1,Leroy Sané,7,59,11.61809,,57.1,4.4,59.8,15.7,Regular Play,Open Play
+Bayern Munich,Leroy Sané,1,Noussair Mazraoui,8,2,31.975773,,63.2,26.1,61.0,58.0,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,Aleksandar Pavlović,8,7,7.9630394,,73.0,71.5,68.4,65.0,Regular Play,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Eric Dier,8,10,23.331095,,67.3,60.3,55.8,40.0,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Leon Goretzka,8,13,11.85327,,56.0,39.0,66.5,33.5,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,1,Eric Dier,8,14,13.705838,,66.5,33.5,54.9,40.8,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,8,17,19.749683,,54.9,42.2,58.6,61.6,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,8,19,17.495142,,58.6,60.8,55.4,43.6,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Leon Goretzka,8,20,5.7306194,,55.4,43.6,58.2,38.6,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,1,Eric Dier,8,22,12.983451,,57.4,38.4,47.5,46.8,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Min Jae Kim,8,25,44.29221,Out,33.5,43.4,22.1,0.6,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Florian Wirtz,8,32,12.8514595,,86.8,80.0,98.8,75.4,From Throw In,Throw-in
+Bayer Leverkusen,Florian Wirtz,1,Granit Xhaka,8,33,7.106335,,96.6,76.8,89.5,76.5,From Throw In,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Josip Stanišić,8,35,1.421267,Incomplete,87.3,75.9,86.2,76.8,From Throw In,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Edmond Fayçal Tapsoba,8,41,19.082977,,71.1,80.0,55.1,69.6,From Throw In,Throw-in
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Jonathan Tah,8,46,20.00025,,57.3,61.6,55.3,41.7,From Throw In,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Edmond Fayçal Tapsoba,8,50,13.727709,,53.7,32.5,50.3,45.8,From Throw In,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Josip Stanišić,8,53,22.601992,,50.6,47.7,61.5,67.5,From Throw In,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Florian Wirtz,8,55,7.574299,,62.5,67.5,68.1,62.4,From Throw In,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Nathan Tella,8,56,50.312622,Incomplete,68.1,62.4,118.1,56.8,From Throw In,Open Play
+Bayern Munich,Manuel Neuer,1,Eric Dier,9,11,13.711674,,10.1,40.6,12.5,27.1,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Min Jae Kim,9,14,11.414026,,12.5,27.1,14.7,15.9,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,1,Eric Dier,9,19,15.044268,,17.4,19.8,14.7,34.6,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Harry Kane,9,24,63.177925,Incomplete,22.9,45.0,85.7,38.1,Regular Play,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Edmond Fayçal Tapsoba,9,27,5.325411,Incomplete,34.4,42.0,37.4,46.4,Regular Play,Recovery
+Bayern Munich,Jamal Musiala,1,Leroy Sané,9,29,9.139475,,82.7,33.7,91.4,30.9,Regular Play,Interception
+Bayern Munich,Leroy Sané,1,Sacha Boey,9,33,17.779202,,94.4,27.2,111.1,21.1,Regular Play,Open Play
+Bayern Munich,Sacha Boey,1,Noussair Mazraoui,9,34,3.9319208,Incomplete,111.1,21.1,110.6,25.0,Regular Play,Open Play
+Bayern Munich,Sacha Boey,1,Leon Goretzka,9,51,12.90155,,110.5,0.1,100.3,8.0,From Throw In,Throw-in
+Bayern Munich,Leon Goretzka,1,Sacha Boey,9,53,5.905929,,101.7,6.7,106.9,3.9,From Throw In,Open Play
+Bayern Munich,Sacha Boey,1,Leon Goretzka,9,53,9.166243,Incomplete,106.7,1.6,105.6,10.7,From Throw In,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Edmond Fayçal Tapsoba,9,56,7.569016,,10.3,63.6,5.1,58.1,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Nathan Tella,9,58,39.014996,Incomplete,5.2,58.2,43.3,66.6,Regular Play,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Harry Kane,10,1,11.322986,Incomplete,76.8,13.5,85.7,20.5,Regular Play,Recovery
+Bayer Leverkusen,Robert Andrich,1,Alejandro Grimaldo García,10,2,16.807438,,34.4,59.6,28.4,43.9,Regular Play,Recovery
+Bayer Leverkusen,Alejandro Grimaldo García,1,Lukáš Hrádecký,10,3,25.157503,,28.4,43.9,3.3,45.6,Regular Play,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Nathan Tella,10,6,62.566444,Incomplete,2.5,45.0,64.5,53.4,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Min Jae Kim,10,11,15.133077,Incomplete,51.2,39.0,36.1,40.0,Regular Play,Recovery
+Bayer Leverkusen,Nathan Tella,1,Amine Adli,10,14,13.780058,,84.0,40.1,92.3,29.1,Regular Play,Recovery
+Bayern Munich,Manuel Neuer,1,Eric Dier,10,32,22.147234,,5.4,32.9,14.7,53.0,From Keeper,Open Play
+Bayern Munich,Eric Dier,1,Min Jae Kim,10,36,34.137516,,14.7,53.0,13.1,18.9,From Keeper,Open Play
+Bayern Munich,Min Jae Kim,1,Noussair Mazraoui,10,41,63.456207,,11.6,20.3,57.8,63.8,From Keeper,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,10,45,11.732433,,49.7,67.4,43.1,77.1,From Keeper,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,10,48,16.211723,Out,43.7,78.1,59.8,80.0,From Keeper,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Piero Martín Hincapié Reyna,10,58,16.447796,,58.7,0.1,42.4,2.3,From Throw In,Throw-in
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Jonathan Tah,11,2,18.92353,,38.1,3.1,29.2,19.8,From Throw In,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Edmond Fayçal Tapsoba,11,7,21.108528,,30.0,29.1,30.6,50.2,From Throw In,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Granit Xhaka,11,9,11.200446,,33.7,55.2,44.9,55.1,From Throw In,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Josip Stanišić,11,11,14.046351,,44.9,55.1,41.8,68.8,From Throw In,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Granit Xhaka,11,13,8.868484,,41.3,66.4,42.4,57.6,From Throw In,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Alejandro Grimaldo García,11,21,15.138032,,36.7,53.8,47.1,42.8,From Free Kick,Free Kick
+Bayer Leverkusen,Alejandro Grimaldo García,1,Florian Wirtz,11,23,8.640602,Incomplete,47.1,42.8,50.6,50.7,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,1,Dayotchanculle Upamecano,11,24,16.200308,,69.5,29.4,56.6,39.2,Regular Play,Interception
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,11,26,18.448034,,54.6,40.3,49.4,58.0,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,11,29,11.988745,,49.4,58.0,43.1,47.8,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,11,33,13.283448,,44.6,48.5,46.8,61.6,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,11,36,12.781237,,46.7,61.6,34.7,57.2,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Manuel Neuer,11,38,25.380505,,33.1,57.2,12.2,42.8,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,1,Min Jae Kim,11,42,41.058983,Out,13.0,41.9,15.2,0.9,Regular Play,Open Play
+Bayer Leverkusen,Nathan Tella,1,Josip Stanišić,11,53,18.675385,,106.3,80.0,88.2,75.4,From Throw In,Throw-in
+Bayer Leverkusen,Josip Stanišić,1,Lukáš Hrádecký,11,56,61.298042,,76.9,75.4,20.0,52.6,From Throw In,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Edmond Fayçal Tapsoba,12,1,13.623509,,23.6,49.6,34.0,58.4,From Throw In,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Granit Xhaka,12,4,9.9,,35.0,59.0,44.9,59.0,From Throw In,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Edmond Fayçal Tapsoba,12,5,27.455418,,45.2,61.6,18.6,54.8,From Throw In,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Jonathan Tah,12,9,29.960808,,17.8,53.4,14.7,23.6,From Throw In,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Piero Martín Hincapié Reyna,12,13,15.729272,,14.5,14.9,23.5,2.0,From Throw In,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Robert Andrich,12,15,9.265528,,16.4,1.8,17.5,11.0,From Throw In,Open Play
+Bayer Leverkusen,Robert Andrich,1,Alejandro Grimaldo García,12,16,12.165936,,17.5,11.0,27.0,3.4,From Throw In,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Piero Martín Hincapié Reyna,12,18,5.192302,,28.0,3.7,23.0,2.3,From Throw In,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Robert Andrich,12,19,7.6896033,Incomplete,23.0,2.3,30.2,5.0,From Throw In,Open Play
+Bayern Munich,Jamal Musiala,1,Leroy Sané,12,20,9.404786,,93.3,73.7,98.7,66.0,Regular Play,Open Play
+Bayern Munich,Leroy Sané,1,Leon Goretzka,12,22,11.905041,,101.0,56.0,98.8,44.3,Regular Play,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Piero Martín Hincapié Reyna,12,42,57.208477,,6.0,42.3,46.0,1.4,From Goal Kick,Goal Kick
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Alejandro Grimaldo García,12,45,19.097906,Incomplete,46.5,0.8,63.7,9.1,From Goal Kick,Open Play
+Bayern Munich,Noussair Mazraoui,1,Leroy Sané,12,47,14.003571,,56.4,71.0,70.3,69.3,From Goal Kick,Interception
+Bayern Munich,Leroy Sané,1,Aleksandar Pavlović,12,48,7.939773,Incomplete,70.6,69.6,64.6,74.8,From Goal Kick,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Piero Martín Hincapié Reyna,12,49,8.286133,,55.5,5.3,47.6,7.8,From Goal Kick,Recovery
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Granit Xhaka,12,51,9.563472,,44.1,7.8,45.2,17.3,From Goal Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Edmond Fayçal Tapsoba,12,56,34.377026,,33.7,19.5,31.4,53.8,From Goal Kick,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Granit Xhaka,13,2,12.010412,,39.6,61.2,32.8,51.3,From Goal Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Edmond Fayçal Tapsoba,13,3,13.901439,,34.4,54.3,34.2,68.2,From Goal Kick,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Lukáš Hrádecký,13,5,29.522196,,30.8,71.8,7.4,53.8,From Goal Kick,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Jonathan Tah,13,9,17.894133,,3.3,46.1,10.9,29.9,From Goal Kick,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Granit Xhaka,13,11,7.0830784,,10.9,29.9,17.0,33.5,From Goal Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Piero Martín Hincapié Reyna,13,12,31.087135,,17.0,33.5,23.5,3.1,From Goal Kick,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Granit Xhaka,13,14,7.125307,,23.0,3.4,23.6,10.5,From Goal Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Amine Adli,13,15,30.621725,,23.6,10.5,52.1,21.7,From Goal Kick,Open Play
+Bayer Leverkusen,Amine Adli,1,Alejandro Grimaldo García,13,17,28.738825,Incomplete,51.7,20.9,75.3,4.5,From Goal Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Manuel Neuer,13,23,23.924046,,18.3,77.0,4.3,57.6,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,1,Min Jae Kim,13,27,35.635094,,6.4,52.6,9.5,17.1,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,1,Sacha Boey,13,29,17.904749,,12.0,12.3,27.3,3.0,Regular Play,Open Play
+Bayern Munich,Sacha Boey,1,,14,0,24.014162,Incomplete,18.8,0.1,42.6,3.3,From Throw In,Throw-in
+Bayern Munich,Sacha Boey,1,Jamal Musiala,14,13,12.461942,,33.1,0.1,43.2,7.4,From Throw In,Throw-in
+Bayern Munich,Jamal Musiala,1,Min Jae Kim,14,15,13.904316,,34.3,11.3,20.5,9.6,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,1,Manuel Neuer,14,17,21.06395,,15.2,9.7,5.7,28.5,From Throw In,Open Play
+Bayern Munich,Manuel Neuer,1,,14,19,34.46404,Incomplete,6.2,27.9,39.3,18.3,From Throw In,Open Play
+Bayer Leverkusen,Robert Andrich,1,Nathan Tella,14,21,9.314505,,80.8,61.8,89.8,64.2,From Throw In,Recovery
+Bayer Leverkusen,Nathan Tella,1,Josip Stanišić,14,22,16.772001,Out,89.5,63.6,83.6,79.3,From Throw In,Open Play
+Bayern Munich,Sacha Boey,1,Aleksandar Pavlović,14,36,9.068627,,35.8,0.1,42.6,6.1,From Throw In,Throw-in
+Bayer Leverkusen,Florian Wirtz,1,Edmond Fayçal Tapsoba,14,39,33.981907,,76.3,74.8,48.4,55.4,Regular Play,Recovery
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Granit Xhaka,14,44,8.044874,,44.0,53.2,50.6,48.6,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Josip Stanišić,14,45,24.801815,,50.3,48.6,50.6,73.4,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Florian Wirtz,14,47,12.946815,,50.6,73.4,60.7,65.3,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Nathan Tella,14,49,21.914606,,63.7,70.5,85.6,71.3,Regular Play,Open Play
+Bayer Leverkusen,Nathan Tella,1,Amine Adli,14,55,2.607681,Incomplete,109.8,65.6,110.0,63.0,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,1,Jamal Musiala,15,12,30.413319,,11.6,45.6,38.0,30.5,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,1,Florian Wirtz,15,16,36.361794,Incomplete,77.0,59.0,109.3,42.3,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,1,Eric Dier,15,21,8.502353,,15.5,41.1,15.3,49.6,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Leon Goretzka,15,25,15.875768,,15.3,49.8,20.5,34.8,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,1,Dayotchanculle Upamecano,15,29,30.953514,,23.1,50.4,37.5,77.8,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Harry Kane,15,32,23.361721,Incomplete,46.7,78.9,55.6,57.3,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,1,Piero Martín Hincapié Reyna,15,33,14.458562,,64.5,22.8,50.1,21.5,Regular Play,Recovery
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Jonathan Tah,15,34,16.282505,,50.1,21.5,42.5,35.9,Regular Play,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Granit Xhaka,15,37,11.901681,,41.1,35.3,48.4,25.9,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Robert Andrich,15,38,6.6730804,,46.5,28.0,49.8,33.8,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,1,Florian Wirtz,15,40,10.3580885,,53.1,34.1,55.8,24.1,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Alejandro Grimaldo García,15,44,15.160475,,76.6,17.6,78.8,2.6,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,Leroy Sané,15,55,12.427792,,91.4,58.0,98.5,68.2,Regular Play,Open Play
+Bayern Munich,Leroy Sané,1,Noussair Mazraoui,15,57,21.092415,,97.1,65.3,117.1,58.6,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,,15,59,11.119802,Incomplete,117.6,58.1,115.4,47.2,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,16,21,24.151398,,100.1,80.0,76.1,77.3,From Throw In,Throw-in
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,16,24,20.488289,,73.9,77.3,64.3,59.2,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Min Jae Kim,16,29,21.71474,,62.6,45.6,63.4,23.9,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,1,Eric Dier,16,33,17.449642,,56.0,24.7,46.0,39.0,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Leon Goretzka,16,37,11.74436,,49.8,47.0,53.0,35.7,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,1,Min Jae Kim,16,41,24.989998,,53.6,33.5,67.3,12.6,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,1,Jamal Musiala,16,45,35.575974,Incomplete,92.5,4.5,118.2,29.1,From Throw In,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Granit Xhaka,16,51,11.926861,,8.2,49.9,19.4,45.8,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Piero Martín Hincapié Reyna,16,54,27.63277,,18.8,37.1,13.4,10.0,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Jonathan Tah,16,57,15.198027,,16.2,8.9,6.5,20.6,Regular Play,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Lukáš Hrádecký,16,59,12.889143,,5.1,23.3,2.9,36.0,Regular Play,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Edmond Fayçal Tapsoba,17,1,25.045958,,2.9,41.1,11.0,64.8,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Amine Adli,17,5,33.68991,,18.6,68.8,51.2,60.3,Regular Play,Open Play
+Bayer Leverkusen,Amine Adli,1,Florian Wirtz,17,7,9.666437,,49.9,60.6,41.1,56.6,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Amine Adli,17,12,29.97082,,70.9,46.9,100.5,51.6,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Robert Andrich,17,31,14.534098,,113.6,0.1,101.6,8.3,From Throw In,Throw-in
+Bayer Leverkusen,Robert Andrich,1,Josip Stanišić,17,34,34.298687,,110.3,15.5,112.9,49.7,From Throw In,Open Play
+Bayern Munich,Leroy Sané,1,Aleksandar Pavlović,18,28,13.807969,,61.0,40.1,47.5,43.0,From Kick Off,Kick Off
+Bayern Munich,Aleksandar Pavlović,1,Min Jae Kim,18,29,21.617817,,46.8,39.7,39.1,19.5,From Kick Off,Open Play
+Bayern Munich,Min Jae Kim,1,Eric Dier,18,32,21.755919,,39.1,19.5,36.5,41.1,From Kick Off,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,18,34,30.502623,,37.1,43.8,49.2,71.8,From Kick Off,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Leon Goretzka,18,38,22.289234,,49.2,71.8,43.7,50.2,From Kick Off,Open Play
+Bayern Munich,Leon Goretzka,1,Eric Dier,18,39,14.358621,,43.5,49.1,33.1,59.0,From Kick Off,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,18,45,21.922134,,33.5,57.3,49.2,72.6,From Kick Off,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Leroy Sané,18,47,12.775759,,56.3,72.3,68.4,68.2,From Kick Off,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Florian Wirtz,19,0,29.58192,Incomplete,49.9,0.1,79.4,2.3,From Throw In,Throw-in
+Bayern Munich,Dayotchanculle Upamecano,1,Manuel Neuer,19,4,38.254543,,32.7,77.5,5.7,50.4,From Throw In,Open Play
+Bayern Munich,Manuel Neuer,1,Dayotchanculle Upamecano,19,7,26.603008,Incomplete,5.7,50.4,16.3,74.8,From Throw In,Open Play
+Bayer Leverkusen,Amine Adli,1,Florian Wirtz,19,12,6.946222,,110.3,3.1,106.8,9.1,From Throw In,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Robert Andrich,19,13,9.263369,,104.8,11.1,98.3,17.7,From Throw In,Open Play
+Bayer Leverkusen,Robert Andrich,1,Florian Wirtz,19,14,4.6861496,,98.3,17.7,101.3,14.1,From Throw In,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Alejandro Grimaldo García,19,15,14.778701,,101.8,13.8,112.2,24.3,From Throw In,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Amine Adli,19,18,8.19878,,114.4,19.0,110.3,11.9,From Throw In,Open Play
+Bayer Leverkusen,Amine Adli,1,Florian Wirtz,19,19,7.2718635,,110.3,11.9,104.1,15.7,From Throw In,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Amine Adli,19,20,8.713208,Incomplete,104.1,15.7,111.5,20.3,From Throw In,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Leroy Sané,19,25,20.30394,Incomplete,33.1,60.8,52.7,66.1,Regular Play,Open Play
+Bayern Munich,Leroy Sané,1,Jamal Musiala,19,30,13.0,,56.8,78.6,61.8,66.6,Regular Play,Open Play
+Bayern Munich,Jamal Musiala,1,Aleksandar Pavlović,19,32,13.087399,,66.4,71.8,76.6,80.0,Regular Play,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Jamal Musiala,19,35,18.310926,,79.0,78.9,96.3,72.9,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Alejandro Grimaldo García,19,41,10.423532,,20.0,2.3,26.8,10.2,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Jonathan Tah,19,42,16.223747,,26.8,10.2,10.7,8.2,Regular Play,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Piero Martín Hincapié Reyna,19,44,11.871394,,10.7,8.2,20.5,1.5,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Amine Adli,19,47,31.645695,,28.2,1.4,54.5,19.0,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Robert Andrich,20,13,11.500435,,48.7,11.0,43.2,21.1,From Free Kick,Free Kick
+Bayer Leverkusen,Robert Andrich,1,Jonathan Tah,20,14,14.024621,,44.6,22.0,40.8,35.5,From Free Kick,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Robert Andrich,20,17,11.103603,,40.5,35.7,48.2,27.7,From Free Kick,Open Play
+Bayer Leverkusen,Robert Andrich,1,Jonathan Tah,20,18,13.160547,,49.8,29.3,37.2,33.1,From Free Kick,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Edmond Fayçal Tapsoba,20,21,29.621952,,36.2,34.1,42.7,63.0,From Free Kick,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Nathan Tella,20,27,13.250283,Incomplete,75.8,66.9,88.4,62.8,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,1,Harry Kane,20,28,38.01184,Incomplete,33.9,21.1,70.6,31.0,From Free Kick,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Piero Martín Hincapié Reyna,20,35,19.501026,,30.8,47.8,30.6,28.3,From Free Kick,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Jonathan Tah,20,38,19.731194,,30.6,28.3,27.0,47.7,From Free Kick,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Granit Xhaka,20,41,21.4758,,28.0,51.3,34.4,71.8,From Free Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Josip Stanišić,20,44,7.083784,,32.8,71.8,38.1,76.5,From Free Kick,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Edmond Fayçal Tapsoba,20,45,1.9416488,Incomplete,37.4,75.9,37.0,74.0,From Free Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Josip Stanišić,20,54,9.404786,,10.4,70.5,2.7,75.9,From Free Kick,Open Play
+Bayer Leverkusen,Josip Stanišić,1,,20,56,19.126944,Out,3.7,76.5,22.7,78.7,From Free Kick,Open Play
+Bayern Munich,Sacha Boey,1,Harry Kane,21,19,13.726617,,99.5,0.1,86.4,4.2,From Throw In,Throw-in
+Bayern Munich,Harry Kane,1,Eric Dier,21,22,26.595676,,72.5,7.7,55.2,27.9,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,21,25,17.207266,,55.8,31.6,56.3,48.8,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,21,28,28.435541,,56.8,53.8,73.1,77.1,From Throw In,Open Play
+Bayern Munich,Noussair Mazraoui,1,Leroy Sané,21,32,8.04301,,70.8,72.7,77.1,67.7,From Throw In,Open Play
+Bayern Munich,Leroy Sané,1,Dayotchanculle Upamecano,21,36,15.620819,,78.3,76.7,63.2,72.7,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,21,39,22.99413,,61.6,71.3,50.8,51.0,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Sacha Boey,21,43,61.6069,,53.6,46.8,98.2,4.3,From Throw In,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Edmond Fayçal Tapsoba,21,49,14.897651,,2.2,72.0,8.5,58.5,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Josip Stanišić,21,51,17.551353,,8.5,58.5,17.1,73.8,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Nathan Tella,21,52,13.505924,,18.2,73.6,31.7,74.0,Regular Play,Open Play
+Bayer Leverkusen,Nathan Tella,1,Granit Xhaka,21,54,18.206867,,32.0,76.2,31.5,58.0,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Piero Martín Hincapié Reyna,21,58,40.124058,,30.2,47.4,41.5,8.9,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Nathan Tella,22,3,53.29024,,68.8,15.7,108.0,51.8,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Jonathan Tah,22,48,46.109108,,120.0,80.0,111.4,34.7,From Corner,Corner
+Bayer Leverkusen,Alejandro Grimaldo García,1,Robert Andrich,23,33,31.771685,,120.0,0.1,114.0,31.3,From Corner,Corner
+Bayern Munich,Sacha Boey,1,Leroy Sané,23,35,27.00463,Incomplete,8.8,33.0,30.1,49.6,From Corner,Recovery
+Bayer Leverkusen,Granit Xhaka,1,Alejandro Grimaldo García,23,37,26.84865,Incomplete,90.0,30.5,110.1,12.7,From Corner,Recovery
+Bayern Munich,Noussair Mazraoui,1,Aleksandar Pavlović,23,41,13.152946,Incomplete,10.0,67.4,23.0,69.4,From Corner,Recovery
+Bayer Leverkusen,Alejandro Grimaldo García,1,Josip Stanišić,23,43,8.062258,,97.1,10.7,93.1,17.7,From Corner,Recovery
+Bayer Leverkusen,Josip Stanišić,1,Granit Xhaka,23,45,17.11286,,91.0,19.4,74.9,25.2,From Corner,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Alejandro Grimaldo García,23,47,23.829603,,75.1,25.3,83.5,3.0,From Corner,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Josip Stanišić,23,52,25.045757,Pass Offside,92.4,18.6,117.2,15.1,From Corner,Open Play
+Bayern Munich,Manuel Neuer,1,Min Jae Kim,24,12,23.787601,,12.5,59.7,21.3,37.6,From Free Kick,Free Kick
+Bayern Munich,Min Jae Kim,1,Leon Goretzka,24,16,9.884331,,24.4,28.1,33.3,32.4,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,1,Min Jae Kim,24,17,10.748954,,33.7,33.0,26.2,25.3,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,1,Eric Dier,24,20,20.474863,,29.7,25.9,25.8,46.0,From Free Kick,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,24,26,27.011848,,33.7,43.5,45.7,67.7,From Free Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,24,29,12.342204,,50.1,71.7,60.4,78.5,From Free Kick,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,24,31,17.601137,,60.4,78.5,42.8,78.3,From Free Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,24,33,24.57336,,42.8,78.3,29.1,57.9,From Free Kick,Open Play
+Bayern Munich,Eric Dier,1,Aleksandar Pavlović,24,38,9.1,,36.8,49.3,45.9,49.3,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Min Jae Kim,24,41,25.443663,,44.3,41.1,41.6,15.8,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,1,Jamal Musiala,24,43,13.396268,Incomplete,41.6,15.8,52.7,8.3,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,1,Manuel Neuer,24,50,17.410341,,3.6,7.3,4.2,24.7,From Free Kick,Recovery
+Bayern Munich,Manuel Neuer,1,Leroy Sané,24,52,49.063736,Incomplete,6.8,21.6,55.8,24.1,From Free Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Florian Wirtz,24,57,20.550669,,72.9,54.2,91.7,62.5,From Free Kick,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Amine Adli,24,59,10.683165,Incomplete,92.6,63.3,100.4,56.0,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,1,Jamal Musiala,24,59,10.307764,,19.7,24.1,29.7,21.6,From Free Kick,Interception
+Bayern Munich,Min Jae Kim,1,Eric Dier,25,22,39.615276,,38.3,12.8,37.2,52.4,From Free Kick,Free Kick
+Bayern Munich,Eric Dier,1,Leon Goretzka,25,27,19.991247,,38.1,51.6,47.2,33.8,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,1,Eric Dier,25,29,15.570806,,47.0,37.1,39.6,50.8,From Free Kick,Open Play
+Bayern Munich,Eric Dier,1,Aleksandar Pavlović,25,31,10.7,,39.4,51.0,50.1,51.0,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Leon Goretzka,25,33,12.753431,,47.9,47.6,42.6,36.0,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,1,Min Jae Kim,25,36,23.121635,,42.2,33.0,41.2,9.9,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,1,Sacha Boey,25,38,21.920311,,40.8,11.0,62.5,7.9,From Free Kick,Open Play
+Bayern Munich,Sacha Boey,1,Min Jae Kim,25,52,17.079227,,62.0,8.7,45.7,13.8,From Free Kick,Free Kick
+Bayern Munich,Min Jae Kim,1,Eric Dier,25,53,24.665766,,45.6,15.6,43.8,40.2,From Free Kick,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,26,0,25.437178,,56.5,52.8,73.3,71.9,From Free Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Leroy Sané,26,3,15.930474,,89.3,71.9,92.0,56.2,From Free Kick,Open Play
+Bayern Munich,Leroy Sané,1,Aleksandar Pavlović,26,4,8.237719,,92.0,56.8,85.1,61.3,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Dayotchanculle Upamecano,26,6,12.134249,,85.1,62.3,83.3,74.3,From Free Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,26,8,21.881956,,79.3,74.8,62.4,60.9,From Free Kick,Open Play
+Bayern Munich,Eric Dier,1,Leroy Sané,26,13,13.764084,,63.2,53.3,76.4,49.4,From Free Kick,Open Play
+Bayern Munich,Leroy Sané,1,Jamal Musiala,26,15,4.883646,,77.2,50.2,73.6,46.9,From Free Kick,Open Play
+Bayern Munich,Jamal Musiala,1,Aleksandar Pavlović,26,16,20.130821,,74.0,47.1,79.0,66.6,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Noussair Mazraoui,26,18,26.086395,,79.3,66.6,103.0,77.5,From Free Kick,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Edmond Fayçal Tapsoba,26,33,16.471188,,11.1,42.3,15.4,58.2,From Keeper,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Florian Wirtz,26,37,21.333776,,25.9,62.1,47.2,60.9,From Keeper,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Nathan Tella,26,38,13.200758,,48.6,62.1,58.7,70.6,From Keeper,Open Play
+Bayern Munich,Sacha Boey,1,Min Jae Kim,26,49,16.651726,,50.9,0.1,35.7,6.9,From Throw In,Throw-in
+Bayern Munich,Min Jae Kim,1,Eric Dier,26,52,21.227577,,37.2,9.2,34.1,30.2,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Leon Goretzka,26,54,10.965857,,34.6,27.4,44.6,22.9,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,1,Eric Dier,26,56,13.179529,,43.6,22.9,33.7,31.6,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Leon Goretzka,27,2,10.589146,,41.6,36.9,48.3,28.7,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,1,Dayotchanculle Upamecano,27,4,32.69327,,45.7,38.9,51.9,71.0,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Aleksandar Pavlović,27,6,11.136427,,54.7,71.5,55.6,60.4,From Throw In,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Dayotchanculle Upamecano,27,8,13.485177,,54.7,61.9,51.5,75.0,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,27,8,24.252834,,51.5,75.0,35.7,56.6,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Leroy Sané,27,11,21.015232,,37.7,54.8,58.7,54.0,From Throw In,Open Play
+Bayern Munich,Leroy Sané,1,Eric Dier,27,13,16.451445,,53.2,54.6,36.8,55.9,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Leon Goretzka,27,15,14.115594,,36.6,55.9,42.1,42.9,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,1,Aleksandar Pavlović,27,17,11.754574,,42.1,42.9,46.5,53.8,From Throw In,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Leroy Sané,27,20,9.276314,,50.9,50.4,57.8,44.2,From Throw In,Open Play
+Bayern Munich,Leroy Sané,1,Leon Goretzka,27,21,12.055289,,57.8,43.5,46.5,39.3,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,1,Dayotchanculle Upamecano,27,23,28.760563,,46.5,39.3,61.4,63.9,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,,27,31,8.79659,Incomplete,97.2,57.9,105.9,56.6,From Throw In,Open Play
+Bayern Munich,Leroy Sané,1,Noussair Mazraoui,27,34,7.7665954,Incomplete,117.0,55.3,110.6,59.7,From Throw In,Open Play
+Bayer Leverkusen,Amine Adli,1,Alejandro Grimaldo García,27,35,4.2520585,,9.5,20.4,6.3,23.2,Regular Play,Interception
+Bayer Leverkusen,Alejandro Grimaldo García,1,Amine Adli,27,36,13.063308,,6.9,23.2,11.3,10.9,Regular Play,Open Play
+Bayer Leverkusen,Amine Adli,1,Florian Wirtz,27,38,1.5,Incomplete,13.8,6.7,15.3,6.7,Regular Play,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Amine Adli,28,21,61.39422,,13.5,12.4,74.8,9.0,From Free Kick,Free Kick
+Bayer Leverkusen,Amine Adli,1,Florian Wirtz,28,25,13.587127,Out,75.1,10.7,83.6,0.1,From Free Kick,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,28,32,20.112185,,37.0,80.0,17.9,73.7,From Throw In,Throw-in
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,28,35,11.8207445,,16.5,73.5,6.2,67.7,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Leroy Sané,28,37,38.47038,,6.2,69.9,44.1,63.3,From Throw In,Open Play
+Bayern Munich,Leroy Sané,1,Jamal Musiala,28,40,8.770975,Incomplete,43.8,63.3,36.1,59.1,From Throw In,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Jamal Musiala,28,43,13.595588,,31.0,59.5,37.0,47.3,From Throw In,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Granit Xhaka,28,47,7.2111025,,79.5,38.2,79.1,31.0,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Robert Andrich,28,49,10.131634,,78.3,30.5,68.2,29.7,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,1,Edmond Fayçal Tapsoba,28,50,14.3,,68.2,29.3,62.7,42.5,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Granit Xhaka,28,52,7.2945185,,62.7,42.5,66.2,36.1,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Josip Stanišić,28,53,43.245346,Out,65.8,36.1,70.4,79.1,Regular Play,Open Play
+Bayern Munich,Sacha Boey,1,Min Jae Kim,28,59,20.576685,,52.1,0.1,32.3,5.7,From Throw In,Throw-in
+Bayern Munich,Min Jae Kim,1,Eric Dier,29,2,28.086296,,32.1,10.5,29.9,38.5,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Leon Goretzka,29,5,9.167879,,32.5,37.8,41.4,35.6,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,1,Aleksandar Pavlović,29,10,6.325346,,38.3,45.3,43.2,41.3,From Throw In,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Leon Goretzka,29,13,10.18332,,43.0,40.3,39.9,50.0,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,1,Dayotchanculle Upamecano,29,15,27.180325,,41.0,50.0,56.1,72.6,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,29,20,7.1,Incomplete,72.7,78.9,79.8,78.9,From Throw In,Open Play
+Bayern Munich,Noussair Mazraoui,1,Leon Goretzka,29,27,6.0207973,,87.9,80.0,86.7,74.1,From Throw In,Throw-in
+Bayern Munich,Leon Goretzka,1,Noussair Mazraoui,29,28,2.9681644,Incomplete,88.1,77.0,86.5,79.5,From Throw In,Open Play
+Bayer Leverkusen,Amine Adli,1,Alejandro Grimaldo García,29,30,3.6013887,,32.4,1.2,28.8,1.1,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Amine Adli,29,31,1.6,,28.6,0.4,30.2,0.4,Regular Play,Open Play
+Bayer Leverkusen,Amine Adli,1,Piero Martín Hincapié Reyna,29,32,1.5652475,Incomplete,30.2,0.4,29.5,1.8,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,29,40,23.005434,,87.7,80.0,64.7,79.5,From Throw In,Throw-in
+Bayern Munich,Dayotchanculle Upamecano,1,Aleksandar Pavlović,29,46,22.365152,,63.6,70.4,57.8,48.8,From Throw In,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Min Jae Kim,29,50,32.919598,,64.9,43.8,72.2,11.7,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,1,Aleksandar Pavlović,29,55,13.29436,,76.6,11.4,67.1,20.7,From Throw In,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Leon Goretzka,29,57,11.321661,,66.5,24.7,65.8,36.0,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,1,Aleksandar Pavlović,29,58,7.5,,65.8,36.0,65.8,28.5,From Throw In,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Dayotchanculle Upamecano,30,0,49.74254,Out,66.5,33.4,83.9,80.0,From Throw In,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Piero Martín Hincapié Reyna,30,8,23.16031,,34.8,0.1,12.6,6.7,From Throw In,Throw-in
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Lukáš Hrádecký,30,12,24.16154,,8.3,11.7,3.6,35.4,From Throw In,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Edmond Fayçal Tapsoba,30,15,29.374308,,4.2,37.8,16.0,64.7,From Throw In,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Nathan Tella,30,18,21.6947,Incomplete,16.6,70.2,38.1,67.3,From Throw In,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Granit Xhaka,30,22,7.7006493,Incomplete,23.9,63.7,28.6,57.6,From Throw In,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Jonathan Tah,30,25,21.65179,,12.9,60.2,8.5,39.0,From Throw In,Recovery
+Bayer Leverkusen,Jonathan Tah,1,Piero Martín Hincapié Reyna,30,29,30.911001,,11.5,30.8,22.2,1.8,From Throw In,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Florian Wirtz,30,34,10.922454,,44.3,5.6,52.6,12.7,From Throw In,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Nathan Tella,30,41,25.99423,,69.0,50.7,81.3,73.6,From Throw In,Open Play
+Bayer Leverkusen,Nathan Tella,1,Josip Stanišić,30,44,10.604244,,91.7,72.2,81.5,69.3,From Throw In,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Edmond Fayçal Tapsoba,30,46,23.123365,,79.9,70.2,63.4,54.0,From Throw In,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Jonathan Tah,30,49,15.708915,,63.4,54.0,60.3,38.6,From Throw In,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Robert Andrich,30,51,13.670406,,60.1,37.4,64.9,24.6,From Throw In,Open Play
+Bayer Leverkusen,Robert Andrich,1,Alejandro Grimaldo García,30,54,8.944272,,65.6,22.2,73.6,18.2,From Throw In,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Piero Martín Hincapié Reyna,30,56,13.346161,,70.7,14.4,75.1,1.8,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,31,1,15.415901,,32.1,74.8,20.2,65.0,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Manuel Neuer,31,3,24.162989,,20.4,64.4,5.6,45.3,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,1,Min Jae Kim,31,8,15.500322,,13.5,36.0,10.0,20.9,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,1,Sacha Boey,31,10,25.020391,,11.8,16.4,33.7,4.3,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Nathan Tella,31,13,10.846659,,85.8,78.0,92.9,69.8,Regular Play,Open Play
+Bayer Leverkusen,Nathan Tella,1,Josip Stanišić,31,15,1.6492423,Incomplete,92.4,71.8,90.8,72.2,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,1,,32,19,41.231056,Unknown,90.2,76.2,111.0,40.6,From Free Kick,Free Kick
+Bayern Munich,Manuel Neuer,1,Sacha Boey,32,28,19.059118,,8.9,39.8,19.1,23.7,From Free Kick,Free Kick
+Bayern Munich,Sacha Boey,1,Min Jae Kim,32,30,12.20041,,19.9,21.9,12.5,31.6,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,1,Sacha Boey,32,35,28.119211,,17.9,25.1,36.6,4.1,From Free Kick,Open Play
+Bayern Munich,Sacha Boey,1,Jamal Musiala,32,38,6.0,,35.1,3.9,35.1,9.9,From Free Kick,Open Play
+Bayern Munich,Sacha Boey,1,Leon Goretzka,32,49,9.404786,,33.9,10.8,35.3,20.1,From Free Kick,Free Kick
+Bayern Munich,Leon Goretzka,1,Dayotchanculle Upamecano,32,51,37.401203,,35.3,23.1,43.0,59.7,From Free Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,32,55,17.112568,,52.9,63.9,65.1,75.9,From Free Kick,Open Play
+Bayern Munich,Noussair Mazraoui,1,Leroy Sané,32,57,42.25222,Incomplete,64.2,76.7,103.7,61.7,From Free Kick,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Lukáš Hrádecký,33,1,17.310402,,16.4,18.4,6.5,32.6,Regular Play,Recovery
+Bayer Leverkusen,Lukáš Hrádecký,1,Edmond Fayçal Tapsoba,33,6,19.052034,,6.9,39.9,12.2,58.2,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Amine Adli,34,46,56.735264,Incomplete,19.5,70.6,76.2,72.6,Other,Open Play
+Bayern Munich,Eric Dier,1,Min Jae Kim,34,49,9.404786,Out,43.9,7.5,50.5,0.8,Other,Recovery
+Bayer Leverkusen,Josip Stanišić,1,Amine Adli,35,5,7.283543,,69.8,80.0,74.9,74.8,From Throw In,Throw-in
+Bayer Leverkusen,Amine Adli,1,Josip Stanišić,35,6,5.658622,,74.7,74.8,70.6,78.7,From Throw In,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Florian Wirtz,35,6,10.878419,,70.7,78.7,74.2,68.4,From Throw In,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Amine Adli,35,8,10.959015,Incomplete,75.3,71.1,85.0,66.0,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,1,Aleksandar Pavlović,35,9,9.617692,,35.1,14.1,44.6,12.6,Regular Play,Interception
+Bayern Munich,Aleksandar Pavlović,1,Sacha Boey,35,11,10.581588,,44.6,12.6,39.2,3.5,Regular Play,Open Play
+Bayern Munich,Sacha Boey,1,Aleksandar Pavlović,35,13,8.049845,Incomplete,39.4,4.5,43.0,11.7,Regular Play,Open Play
+Bayern Munich,Sacha Boey,1,Aleksandar Pavlović,35,14,2.1540658,,36.6,9.7,38.6,10.5,Regular Play,Recovery
+Bayer Leverkusen,Nathan Tella,1,Florian Wirtz,35,16,5.7688823,,85.8,63.7,89.0,58.9,Regular Play,Recovery
+Bayer Leverkusen,Florian Wirtz,1,Robert Andrich,35,18,8.635392,,85.0,64.0,89.1,71.6,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Piero Martín Hincapié Reyna,36,9,35.82206,Incomplete,93.5,74.2,109.4,42.1,From Free Kick,Free Kick
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Amine Adli,36,13,10.012492,,108.7,31.8,109.2,41.8,From Free Kick,Recovery
+Bayern Munich,Manuel Neuer,1,Leroy Sané,36,17,32.328934,,10.2,52.2,42.2,56.8,From Keeper,Open Play
+Bayern Munich,Leroy Sané,1,Leon Goretzka,36,25,18.578482,,43.9,52.0,48.5,34.0,From Keeper,Open Play
+Bayern Munich,Leroy Sané,1,Jamal Musiala,36,33,3.753665,Incomplete,78.0,10.5,80.8,13.0,From Keeper,Open Play
+Bayern Munich,Sacha Boey,1,Min Jae Kim,36,43,22.394642,,91.5,0.1,70.1,6.7,From Throw In,Throw-in
+Bayern Munich,Min Jae Kim,1,Eric Dier,36,46,26.077576,,66.0,8.7,55.8,32.7,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,36,49,35.93564,,57.6,36.7,80.0,64.8,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Aleksandar Pavlović,36,51,12.816006,,80.0,64.8,73.1,54.0,From Throw In,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Dayotchanculle Upamecano,36,56,26.05091,,75.8,49.1,78.6,75.0,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,37,2,26.841946,,78.6,75.0,65.1,51.8,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Min Jae Kim,37,4,27.10904,,63.6,47.8,62.9,20.7,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,1,Eric Dier,37,7,23.27939,,61.2,22.7,56.5,45.5,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Leon Goretzka,37,9,14.288807,,55.6,45.3,63.2,33.2,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,1,Sacha Boey,37,15,17.81011,,68.7,24.9,69.3,7.1,From Throw In,Open Play
+Bayern Munich,Sacha Boey,1,Min Jae Kim,37,16,19.937904,,69.3,7.1,49.9,11.7,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,1,Eric Dier,37,19,24.69514,,42.6,17.8,47.0,42.1,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Aleksandar Pavlović,37,23,11.587062,,50.3,43.3,60.8,48.2,From Throw In,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Dayotchanculle Upamecano,37,25,25.18035,,57.6,50.0,64.2,74.3,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,37,28,9.080198,,67.8,74.5,75.1,79.9,From Throw In,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,37,29,6.511528,,72.2,78.7,65.8,77.5,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Aleksandar Pavlović,37,32,8.902246,,64.7,77.5,64.5,68.6,From Throw In,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Dayotchanculle Upamecano,37,32,10.748954,,64.5,68.8,57.0,76.5,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Leon Goretzka,37,34,17.79101,,57.0,76.3,63.4,59.7,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,1,Dayotchanculle Upamecano,37,35,17.901117,,63.4,60.4,47.7,69.0,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,37,36,20.678734,,47.7,69.0,34.6,53.0,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Manuel Neuer,37,39,24.634325,,32.9,56.8,12.7,42.7,From Throw In,Open Play
+Bayern Munich,Manuel Neuer,1,Min Jae Kim,37,41,23.584742,,12.7,42.7,21.7,20.9,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,1,Aleksandar Pavlović,37,42,41.217957,Incomplete,21.5,20.9,43.9,55.5,From Throw In,Open Play
+Bayer Leverkusen,Robert Andrich,1,Amine Adli,37,44,2.4698179,Incomplete,76.2,24.6,78.5,25.5,From Throw In,Recovery
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,37,51,16.59518,,53.6,47.1,57.2,63.3,From Throw In,Open Play
+Bayern Munich,Noussair Mazraoui,1,Leroy Sané,37,58,6.177378,Incomplete,76.8,62.3,82.2,59.3,From Throw In,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Florian Wirtz,38,0,7.7781744,,40.8,20.6,46.3,26.1,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Amine Adli,38,1,11.236102,,47.0,24.4,51.0,13.9,Regular Play,Open Play
+Bayer Leverkusen,Amine Adli,1,Piero Martín Hincapié Reyna,38,2,6.596969,,51.8,12.2,53.4,18.6,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Amine Adli,38,4,15.03762,Incomplete,56.1,15.3,62.3,1.6,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Florian Wirtz,38,22,6.395311,,56.9,0.1,55.8,6.4,From Throw In,Throw-in
+Bayer Leverkusen,Florian Wirtz,1,Alejandro Grimaldo García,38,23,5.4589376,,55.9,6.0,56.7,0.6,From Throw In,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Piero Martín Hincapié Reyna,38,26,11.6068945,,50.4,2.6,38.8,2.2,From Throw In,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Jonathan Tah,38,27,24.21673,,38.1,2.2,31.5,25.5,From Throw In,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Josip Stanišić,38,31,38.729057,,31.7,25.5,45.2,61.8,From Throw In,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Granit Xhaka,38,34,8.514693,,48.1,58.4,47.6,49.9,From Throw In,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Alejandro Grimaldo García,38,39,10.973149,,64.3,24.6,67.8,14.2,From Throw In,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Piero Martín Hincapié Reyna,38,42,23.259623,,83.6,13.7,106.2,8.2,From Throw In,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Alejandro Grimaldo García,38,44,10.264989,,106.6,8.2,99.0,15.1,From Throw In,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Florian Wirtz,38,47,7.1175838,,97.9,17.5,98.4,24.6,From Throw In,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Piero Martín Hincapié Reyna,38,52,9.64002,,109.2,13.3,101.5,7.5,From Throw In,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Granit Xhaka,38,53,6.484597,,100.8,5.3,94.7,7.5,From Throw In,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Jonathan Tah,38,56,13.577187,,87.0,1.8,74.5,7.1,From Throw In,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Edmond Fayçal Tapsoba,38,59,27.596558,,65.8,4.2,50.4,27.1,From Throw In,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Josip Stanišić,39,3,19.825237,,45.2,31.3,55.4,48.3,From Throw In,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Jonathan Tah,39,5,24.40922,,55.4,48.3,48.8,24.8,From Throw In,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Florian Wirtz,39,8,11.901681,,48.8,24.8,60.7,24.6,From Throw In,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Jonathan Tah,39,9,9.741663,,58.7,23.7,49.0,22.8,From Throw In,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Alejandro Grimaldo García,39,11,18.469435,,49.0,22.8,67.4,21.2,From Throw In,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Granit Xhaka,39,13,18.693583,,65.2,21.2,58.9,3.6,From Throw In,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Piero Martín Hincapié Reyna,39,16,8.109871,,59.1,3.0,67.2,2.6,From Throw In,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Granit Xhaka,39,18,9.3085985,,65.1,2.4,55.8,2.0,From Throw In,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Jonathan Tah,39,21,10.288342,,49.4,4.4,45.0,13.7,From Throw In,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Robert Andrich,39,22,5.420332,,48.1,18.6,50.8,23.3,From Throw In,Open Play
+Bayer Leverkusen,Robert Andrich,1,Edmond Fayçal Tapsoba,39,23,29.231833,,49.8,23.2,27.5,42.1,From Throw In,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Lukáš Hrádecký,39,26,14.384019,,27.7,42.1,13.8,38.4,From Throw In,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Jonathan Tah,39,35,17.962183,,14.0,36.4,19.8,19.4,From Throw In,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Florian Wirtz,39,37,20.634438,,20.2,19.7,40.5,16.0,From Throw In,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Granit Xhaka,39,39,16.096273,,38.6,15.7,33.6,31.0,From Throw In,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Robert Andrich,39,41,24.629251,,37.0,33.0,50.8,53.4,From Throw In,Open Play
+Bayer Leverkusen,Robert Andrich,1,Josip Stanišić,39,43,25.10717,,57.4,55.8,75.5,73.2,From Throw In,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Nathan Tella,39,45,27.238943,,75.8,73.2,102.8,69.6,From Throw In,Open Play
+Bayer Leverkusen,Nathan Tella,1,Alejandro Grimaldo García,39,54,21.38247,,111.3,77.5,92.4,67.5,From Throw In,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Granit Xhaka,39,57,8.988882,,90.8,65.8,86.0,58.2,From Throw In,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Piero Martín Hincapié Reyna,39,59,29.516945,,86.2,53.0,87.2,23.5,From Throw In,Open Play
+Bayern Munich,Manuel Neuer,1,Eric Dier,40,13,17.12834,,6.7,40.3,22.0,48.0,From Goal Kick,Goal Kick
+Bayern Munich,Eric Dier,1,Min Jae Kim,40,29,24.891766,,30.6,47.5,26.8,22.9,From Goal Kick,Open Play
+Bayern Munich,Min Jae Kim,1,Eric Dier,40,32,31.548376,,24.0,22.9,29.3,54.0,From Goal Kick,Open Play
+Bayern Munich,Eric Dier,1,Noussair Mazraoui,40,37,28.578663,,44.1,62.8,69.8,75.3,From Goal Kick,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,40,40,11.045361,,69.8,76.5,58.8,75.5,From Goal Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Aleksandar Pavlović,40,43,9.104943,,56.9,73.5,57.2,64.4,From Goal Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Dayotchanculle Upamecano,40,43,12.822247,,57.2,64.4,49.7,74.8,From Goal Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,40,45,19.990248,,50.1,75.3,34.5,62.8,From Goal Kick,Open Play
+Bayern Munich,Eric Dier,1,Aleksandar Pavlović,40,50,6.519202,,43.2,54.9,48.7,58.4,From Goal Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Leon Goretzka,40,53,10.632027,,43.4,53.5,40.4,43.3,From Goal Kick,Open Play
+Bayern Munich,Leon Goretzka,1,Dayotchanculle Upamecano,40,57,26.001923,,41.6,49.6,43.9,75.5,From Goal Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,41,0,24.907026,,45.0,75.9,31.0,55.3,From Goal Kick,Open Play
+Bayern Munich,Eric Dier,1,Aleksandar Pavlović,41,3,10.700467,,34.3,50.0,42.8,43.5,From Goal Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Eric Dier,41,4,18.346935,,42.4,43.3,35.5,60.3,From Goal Kick,Open Play
+Bayern Munich,Eric Dier,1,Min Jae Kim,41,10,58.83205,Incomplete,47.0,53.8,90.6,14.3,From Goal Kick,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Nathan Tella,41,13,10.660675,,29.5,65.8,39.7,62.7,Regular Play,Recovery
+Bayer Leverkusen,Nathan Tella,1,Edmond Fayçal Tapsoba,41,15,16.37834,,39.7,62.3,24.5,56.2,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Josip Stanišić,41,17,15.662695,,24.7,57.6,26.1,73.2,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Edmond Fayçal Tapsoba,41,20,9.741663,,20.9,72.0,20.0,62.3,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Granit Xhaka,41,21,8.745856,,20.6,60.2,26.1,53.4,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Robert Andrich,41,22,15.961516,Incomplete,26.1,53.4,27.5,69.3,Regular Play,Open Play
+Bayern Munich,Sacha Boey,1,Aleksandar Pavlović,41,23,9.066973,Incomplete,92.6,10.8,91.5,19.8,Regular Play,Recovery
+Bayer Leverkusen,Granit Xhaka,1,Amine Adli,41,26,32.966194,,36.8,66.9,69.4,71.8,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,1,Sacha Boey,41,33,44.571854,,8.4,35.8,45.7,11.4,Regular Play,Recovery
+Bayern Munich,Leon Goretzka,1,Aleksandar Pavlović,42,13,21.289669,,47.2,13.6,50.7,34.6,From Free Kick,Free Kick
+Bayern Munich,Aleksandar Pavlović,1,Noussair Mazraoui,42,17,41.09039,,46.3,46.2,72.2,78.1,From Free Kick,Open Play
+Bayern Munich,Noussair Mazraoui,1,Leroy Sané,42,21,45.642525,,74.0,78.5,110.8,51.5,From Free Kick,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Amine Adli,43,1,68.895935,,6.0,42.7,73.6,56.0,From Goal Kick,Goal Kick
+Bayer Leverkusen,Amine Adli,1,Nathan Tella,43,5,1.8,Incomplete,73.6,56.0,73.6,57.8,From Goal Kick,Open Play
+Bayern Munich,Leon Goretzka,1,Eric Dier,43,37,25.325087,,63.8,22.5,53.2,45.5,From Free Kick,Free Kick
+Bayern Munich,Eric Dier,1,Sacha Boey,43,44,59.860924,,65.3,55.9,94.6,3.7,From Free Kick,Open Play
+Bayern Munich,Sacha Boey,1,Min Jae Kim,43,54,22.653034,,86.3,0.1,64.3,5.5,From Throw In,Throw-in
+Bayern Munich,Min Jae Kim,1,Eric Dier,43,58,33.8851,,56.5,8.1,54.1,41.9,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,44,3,24.988197,,63.8,53.8,79.3,73.4,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,44,6,7.81025,Incomplete,83.7,75.5,91.3,77.3,From Throw In,Open Play
+Bayern Munich,Noussair Mazraoui,1,Dayotchanculle Upamecano,44,16,20.706762,,91.7,80.0,71.1,77.9,From Throw In,Throw-in
+Bayern Munich,Dayotchanculle Upamecano,1,Eric Dier,44,18,16.446884,,71.1,77.9,57.4,68.8,From Throw In,Open Play
+Bayern Munich,Eric Dier,1,Leroy Sané,44,23,7.9120164,Incomplete,62.9,58.9,70.5,61.1,From Throw In,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Florian Wirtz,44,26,23.306007,,55.2,18.6,75.8,7.7,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Nathan Tella,44,34,10.412012,,110.8,22.4,107.9,12.4,Regular Play,Open Play
+Bayer Leverkusen,Nathan Tella,1,Granit Xhaka,44,37,4.545327,,106.8,10.9,103.9,14.4,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Amine Adli,44,40,13.541787,,103.6,13.7,95.3,3.0,Regular Play,Open Play
+Bayer Leverkusen,Amine Adli,1,Florian Wirtz,44,42,11.011357,,98.1,2.4,107.2,8.6,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Granit Xhaka,44,42,7.387828,,107.2,8.6,101.5,13.3,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Nathan Tella,44,45,8.249243,,103.9,10.4,104.8,2.2,Regular Play,Open Play
+Bayer Leverkusen,Nathan Tella,1,Piero Martín Hincapié Reyna,44,47,25.72664,,104.8,1.8,82.9,15.3,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Robert Andrich,44,50,8.70919,,84.0,17.8,79.1,25.0,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,1,Piero Martín Hincapié Reyna,44,51,10.141499,,79.7,25.2,77.5,15.3,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Granit Xhaka,44,53,15.368799,,75.8,14.4,84.6,1.8,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Florian Wirtz,44,56,11.321661,,94.7,12.1,105.4,8.4,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Nathan Tella,44,59,13.366002,Out,90.0,9.7,99.3,0.1,Regular Play,Recovery
+Bayern Munich,Noussair Mazraoui,1,Leon Goretzka,45,24,7.623647,,25.4,80.0,24.8,72.4,From Throw In,Throw-in
+Bayern Munich,Leon Goretzka,1,Noussair Mazraoui,45,25,6.7446275,,25.2,73.0,27.0,79.5,From Throw In,Open Play
+Bayern Munich,Noussair Mazraoui,1,Harry Kane,45,26,29.385881,Incomplete,29.0,79.0,58.2,75.7,From Throw In,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Robert Andrich,45,28,6.797794,,61.9,4.4,64.9,10.5,Regular Play,Recovery
+Bayer Leverkusen,Robert Andrich,1,Edmond Fayçal Tapsoba,45,30,22.807894,,64.9,10.5,46.3,23.7,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Lukáš Hrádecký,45,32,30.984028,,39.7,22.0,14.2,39.6,Regular Play,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Edmond Fayçal Tapsoba,45,36,13.479243,,18.2,43.2,25.7,54.4,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Amine Adli,45,40,21.016184,Incomplete,35.4,69.1,55.6,63.3,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,1,Sacha Boey,45,41,12.402016,,64.5,16.8,71.1,6.3,Regular Play,Interception
+Bayern Munich,Sacha Boey,1,Aleksandar Pavlović,45,44,23.521267,,65.3,6.7,64.3,30.2,Regular Play,Open Play
+Bayern Munich,Aleksandar Pavlović,1,Dayotchanculle Upamecano,45,46,18.580904,,64.2,30.7,46.1,34.9,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Manuel Neuer,45,48,31.676489,,45.7,34.7,14.9,42.1,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,1,Dayotchanculle Upamecano,45,50,28.5,,14.9,44.0,37.7,61.1,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Noussair Mazraoui,45,53,12.215564,,37.9,66.4,43.0,77.5,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,1,Eric Dier,45,56,19.712433,,33.9,73.5,34.6,53.8,Regular Play,Open Play
+Bayern Munich,Eric Dier,1,Dayotchanculle Upamecano,45,59,19.684765,,34.6,59.3,42.1,77.5,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,1,Leroy Sané,46,2,21.604166,,37.7,72.8,47.0,53.3,Regular Play,Open Play
+Bayern Munich,Leroy Sané,1,Noussair Mazraoui,46,8,2.4207437,Incomplete,77.1,51.6,79.0,53.1,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Nathan Tella,46,10,28.67002,,36.4,15.7,64.3,9.1,Regular Play,Recovery
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Nathan Tella,46,44,44.853985,,61.4,5.8,106.2,8.0,From Free Kick,Free Kick
+Bayer Leverkusen,Granit Xhaka,2,Edmond Fayçal Tapsoba,45,0,24.398771,,61.0,40.1,38.7,50.0,From Kick Off,Kick Off
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Amine Adli,45,3,57.16861,Incomplete,41.6,50.0,79.5,7.2,From Kick Off,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Dayotchanculle Upamecano,45,7,15.838244,,35.3,65.2,19.9,68.9,Regular Play,Recovery
+Bayern Munich,Dayotchanculle Upamecano,2,Manuel Neuer,45,9,22.62587,,19.2,67.7,4.5,50.5,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,2,Noussair Mazraoui,45,11,48.006042,Incomplete,4.0,50.7,46.3,73.4,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,2,Aleksandar Pavlović,45,19,8.70919,,30.2,80.0,35.1,72.8,From Throw In,Throw-in
+Bayern Munich,Aleksandar Pavlović,2,Dayotchanculle Upamecano,45,20,5.8549123,,34.9,75.0,29.1,75.8,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,2,Min Jae Kim,45,21,59.47941,,28.2,72.3,1.6,19.1,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,2,Sacha Boey,45,26,26.181673,,0.9,19.4,20.1,1.6,From Throw In,Open Play
+Bayern Munich,Sacha Boey,2,Min Jae Kim,45,28,11.130589,,20.1,1.6,14.3,11.1,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,2,Jamal Musiala,45,30,13.44061,,15.3,10.8,28.0,15.2,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,2,Eric Dier,45,53,17.428999,,35.1,16.5,24.2,30.1,From Free Kick,Free Kick
+Bayern Munich,Eric Dier,2,Aleksandar Pavlović,45,56,13.869751,,30.5,41.5,41.9,49.4,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Dayotchanculle Upamecano,46,0,26.082369,,41.3,56.7,61.5,73.2,From Free Kick,Open Play
+Bayern Munich,Dayotchanculle Upamecano,2,Jamal Musiala,46,4,18.77232,,66.7,71.8,71.3,53.6,From Free Kick,Open Play
+Bayern Munich,Jamal Musiala,2,Leroy Sané,46,7,8.321658,,75.2,54.6,70.7,47.6,From Free Kick,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Piero Martín Hincapié Reyna,46,17,10.625442,,48.6,31.0,42.5,22.3,From Free Kick,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Alejandro Grimaldo García,46,21,22.227236,Incomplete,61.5,9.5,83.7,10.6,From Free Kick,Open Play
+Bayern Munich,Noussair Mazraoui,2,Leon Goretzka,46,26,18.874321,,42.8,54.6,37.8,36.4,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,2,Sacha Boey,46,29,31.978899,,37.3,35.2,48.1,5.1,From Free Kick,Open Play
+Bayern Munich,Sacha Boey,2,Aleksandar Pavlović,46,34,12.347064,,43.2,13.6,37.4,24.5,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Leon Goretzka,46,36,12.90155,,37.4,24.5,50.3,24.3,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,2,Aleksandar Pavlović,46,37,11.70171,,49.1,24.0,37.4,23.8,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Min Jae Kim,46,39,24.40922,,40.2,24.6,33.6,48.1,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,2,Aleksandar Pavlović,46,45,8.746428,,40.6,55.0,48.1,59.5,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Jamal Musiala,46,48,15.285614,,49.8,66.4,55.2,52.1,From Free Kick,Open Play
+Bayern Munich,Jamal Musiala,2,Aleksandar Pavlović,46,52,11.225863,,54.6,51.4,49.7,61.5,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Min Jae Kim,46,53,12.682665,,49.7,61.5,45.9,49.4,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,2,Eric Dier,46,55,12.101653,,45.9,48.1,45.7,36.0,From Free Kick,Open Play
+Bayern Munich,Eric Dier,2,Leon Goretzka,46,57,28.540672,,48.8,31.2,64.4,7.3,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,2,Eric Dier,47,5,21.478594,,65.9,22.8,58.6,43.0,From Free Kick,Open Play
+Bayern Munich,Eric Dier,2,Leroy Sané,47,9,13.44061,,67.1,53.2,79.8,57.6,From Free Kick,Open Play
+Bayern Munich,Leroy Sané,2,Eric Dier,47,10,12.601984,,79.8,57.6,67.3,56.0,From Free Kick,Open Play
+Bayern Munich,Eric Dier,2,Leon Goretzka,47,12,8.598256,,71.1,54.6,75.8,47.4,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,2,Aleksandar Pavlović,47,14,16.502728,,70.4,48.5,70.7,32.0,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Leroy Sané,47,17,8.202438,Incomplete,77.9,36.6,86.1,36.4,From Free Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Amine Adli,47,18,5.72014,Incomplete,34.0,43.7,37.4,39.1,From Free Kick,Recovery
+Bayern Munich,Aleksandar Pavlović,2,Jamal Musiala,47,20,4.535416,,82.7,41.0,83.8,36.6,From Free Kick,Recovery
+Bayern Munich,Jamal Musiala,2,Harry Kane,47,21,8.022469,,83.1,37.0,82.5,45.0,From Free Kick,Open Play
+Bayern Munich,Harry Kane,2,Leon Goretzka,47,23,8.000625,,82.3,47.8,74.7,50.3,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,2,Noussair Mazraoui,47,25,26.929537,,75.0,50.3,87.6,74.1,From Free Kick,Open Play
+Bayern Munich,Noussair Mazraoui,2,Jamal Musiala,47,27,5.866856,,86.7,63.7,89.6,58.6,From Free Kick,Open Play
+Bayern Munich,Jamal Musiala,2,Noussair Mazraoui,47,28,2.5455844,,90.7,59.7,88.9,57.9,From Free Kick,Open Play
+Bayern Munich,Noussair Mazraoui,2,Harry Kane,47,30,8.374366,,91.5,50.3,99.7,52.0,From Free Kick,Open Play
+Bayern Munich,Harry Kane,2,Jamal Musiala,47,30,8.273452,,100.0,52.3,91.8,53.4,From Free Kick,Open Play
+Bayern Munich,Leon Goretzka,2,Sacha Boey,47,35,19.730686,,91.3,38.2,92.4,18.5,From Free Kick,Open Play
+Bayern Munich,Sacha Boey,2,Min Jae Kim,47,37,15.179591,,91.2,17.7,77.3,23.8,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,2,Aleksandar Pavlović,47,39,6.2968245,,75.8,24.0,76.9,30.2,From Free Kick,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Noussair Mazraoui,47,42,17.517134,,76.3,37.7,89.6,49.1,From Free Kick,Open Play
+Bayern Munich,Noussair Mazraoui,2,Dayotchanculle Upamecano,47,43,8.19878,Incomplete,88.3,52.3,84.2,59.4,From Free Kick,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Granit Xhaka,47,44,8.105554,,33.6,22.9,33.3,31.0,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Florian Wirtz,47,46,6.789698,,36.5,29.2,41.4,24.5,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Amine Adli,47,47,16.414932,,43.2,24.7,55.9,35.1,Regular Play,Open Play
+Bayer Leverkusen,Amine Adli,2,Florian Wirtz,47,49,19.220821,,62.7,32.1,66.7,13.3,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Amine Adli,47,53,18.619614,Incomplete,77.6,4.6,91.4,17.1,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Leon Goretzka,47,57,20.61965,,25.7,61.7,31.1,41.8,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,2,Jamal Musiala,48,2,10.143471,,42.5,40.6,52.5,42.3,Regular Play,Open Play
+Bayern Munich,Jamal Musiala,2,Harry Kane,48,3,11.384639,,52.5,42.3,56.9,52.8,Regular Play,Open Play
+Bayern Munich,Harry Kane,2,Sacha Boey,48,7,52.963478,,62.3,63.9,100.0,26.7,Regular Play,Open Play
+Bayern Munich,Sacha Boey,2,Leroy Sané,48,15,16.552946,,108.7,0.9,93.7,7.9,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Leon Goretzka,48,18,12.928264,,88.5,11.4,91.8,23.9,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,2,Noussair Mazraoui,48,20,23.805252,,91.3,31.8,90.8,55.6,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Leroy Sané,48,23,13.935925,,90.8,55.6,91.8,41.7,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Leon Goretzka,48,25,7.615773,,94.1,44.1,101.1,41.1,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,2,Leroy Sané,48,26,12.700394,Incomplete,101.1,41.1,113.8,41.2,Regular Play,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,2,Edmond Fayçal Tapsoba,48,43,15.6205,,13.3,46.8,16.9,62.0,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Florian Wirtz,48,45,8.598837,,22.7,65.3,31.2,64.0,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Josip Stanišić,48,46,16.107452,,32.1,64.0,21.7,76.3,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Amine Adli,48,47,39.820724,Incomplete,21.7,76.3,53.7,52.6,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,2,Noussair Mazraoui,48,51,3.1016126,Incomplete,66.4,27.5,63.5,28.6,Regular Play,Recovery
+Bayer Leverkusen,Nathan Tella,2,Alejandro Grimaldo García,48,54,19.578815,,64.5,27.6,70.3,8.9,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Nathan Tella,49,0,11.754574,,92.7,15.7,90.8,27.3,Regular Play,Open Play
+Bayer Leverkusen,Nathan Tella,2,Alejandro Grimaldo García,49,1,21.200235,,91.0,27.8,112.2,27.9,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Eric Dier,50,19,12.61943,,60.0,40.0,47.4,40.7,From Kick Off,Kick Off
+Bayern Munich,Eric Dier,2,Leon Goretzka,50,21,7.7201037,,44.6,31.5,52.0,29.3,From Kick Off,Open Play
+Bayern Munich,Leon Goretzka,2,Min Jae Kim,50,22,14.738385,,52.1,28.6,47.2,14.7,From Kick Off,Open Play
+Bayern Munich,Min Jae Kim,2,Sacha Boey,50,24,18.203571,,47.2,14.7,60.8,2.6,From Kick Off,Open Play
+Bayern Munich,Sacha Boey,2,Leon Goretzka,50,26,6.8117547,,58.3,1.6,57.9,8.4,From Kick Off,Open Play
+Bayern Munich,Leon Goretzka,2,Sacha Boey,50,27,17.014112,Incomplete,58.9,8.9,75.1,3.7,From Kick Off,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Lukáš Hrádecký,50,29,40.534554,,45.0,76.4,9.8,56.3,Regular Play,Recovery
+Bayer Leverkusen,Lukáš Hrádecký,2,Amine Adli,50,31,54.63305,Incomplete,9.8,56.3,64.4,54.4,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Jamal Musiala,50,35,14.741099,Incomplete,55.7,25.7,70.4,24.6,Regular Play,Recovery
+Bayer Leverkusen,Robert Andrich,2,Jonathan Tah,50,38,17.2363,,49.7,55.5,40.7,40.8,Regular Play,Recovery
+Bayer Leverkusen,Jonathan Tah,2,Florian Wirtz,50,40,8.156592,,45.5,44.1,50.8,50.3,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Granit Xhaka,50,41,5.7982755,,49.9,49.9,45.0,46.8,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Piero Martín Hincapié Reyna,50,42,22.520435,,45.0,46.8,35.9,26.2,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Alejandro Grimaldo García,50,46,15.134728,,43.6,19.2,49.1,5.1,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Piero Martín Hincapié Reyna,50,47,8.13941,,47.6,5.0,51.2,12.3,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Aleksandar Pavlović,50,57,11.667476,,56.3,80.0,48.0,71.8,From Throw In,Throw-in
+Bayern Munich,Aleksandar Pavlović,2,Leon Goretzka,50,58,15.152887,,50.6,62.8,55.0,48.3,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,2,Leroy Sané,50,59,10.261579,,55.2,49.8,63.3,56.1,From Throw In,Open Play
+Bayern Munich,Leroy Sané,2,Leon Goretzka,51,0,11.389908,Incomplete,63.3,56.1,55.0,48.3,From Throw In,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Noussair Mazraoui,51,4,33.41811,Incomplete,70.6,69.2,104.0,68.1,From Throw In,Open Play
+Bayern Munich,Noussair Mazraoui,2,Jamal Musiala,51,12,8.900561,,114.3,80.0,114.2,71.1,From Throw In,Throw-in
+Bayern Munich,Jamal Musiala,2,Noussair Mazraoui,51,14,7.02282,,116.1,73.2,109.5,75.6,From Throw In,Open Play
+Bayern Munich,Noussair Mazraoui,2,Sacha Boey,51,16,32.718956,,105.0,70.6,112.7,38.8,From Throw In,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,2,Robert Andrich,51,43,29.034119,,7.0,41.3,19.3,67.6,From Goal Kick,Goal Kick
+Bayer Leverkusen,Robert Andrich,2,Granit Xhaka,51,46,13.685393,,21.5,66.7,27.5,54.4,From Goal Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Edmond Fayçal Tapsoba,51,48,20.183657,,27.7,54.7,10.0,64.4,From Goal Kick,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Josip Stanišić,51,51,44.972214,Incomplete,12.9,67.2,57.4,73.7,From Goal Kick,Open Play
+Bayern Munich,Sacha Boey,2,Leon Goretzka,51,53,13.82353,,62.7,6.4,75.7,11.1,From Goal Kick,Recovery
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Josip Stanišić,52,12,5.5226803,,44.4,77.4,49.9,77.9,From Free Kick,Free Kick
+Bayer Leverkusen,Josip Stanišić,2,Piero Martín Hincapié Reyna,52,14,68.494675,,49.9,77.9,53.5,9.5,From Free Kick,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Jonathan Tah,52,19,16.36154,,50.5,14.4,35.4,20.7,From Free Kick,Open Play
+Bayer Leverkusen,Jonathan Tah,2,Edmond Fayçal Tapsoba,52,24,21.077238,,27.5,25.8,19.5,45.3,From Free Kick,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Josip Stanišić,52,27,15.4858,,17.3,57.4,28.3,68.3,From Free Kick,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Amine Adli,52,29,29.108418,Incomplete,27.7,65.4,56.8,64.7,From Free Kick,Open Play
+Bayern Munich,Eric Dier,2,Leon Goretzka,52,31,18.166452,Incomplete,63.3,15.4,78.4,5.3,From Free Kick,Recovery
+Bayer Leverkusen,Josip Stanišić,2,Amine Adli,52,33,32.87628,,41.7,74.8,74.4,78.2,From Free Kick,Recovery
+Bayer Leverkusen,Florian Wirtz,2,Granit Xhaka,52,43,13.260844,,74.7,80.0,70.0,67.6,From Throw In,Throw-in
+Bayer Leverkusen,Granit Xhaka,2,Piero Martín Hincapié Reyna,52,47,42.214333,,70.2,54.5,71.3,12.3,From Throw In,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Nathan Tella,52,51,8.926926,,83.2,10.8,85.2,19.5,From Throw In,Open Play
+Bayer Leverkusen,Nathan Tella,2,Amine Adli,52,55,61.100735,Out,111.7,18.9,112.0,80.0,From Throw In,Open Play
+Bayern Munich,Sacha Boey,2,Leon Goretzka,53,19,7.5166483,,15.3,0.1,21.6,4.2,From Throw In,Throw-in
+Bayern Munich,Leon Goretzka,2,Sacha Boey,53,20,7.1309185,,21.6,4.0,15.0,1.3,From Throw In,Open Play
+Bayern Munich,Sacha Boey,2,Jamal Musiala,53,21,9.884331,,15.3,1.5,17.2,11.2,From Throw In,Open Play
+Bayern Munich,Jamal Musiala,2,Manuel Neuer,53,23,16.189503,,12.4,19.8,10.7,35.9,From Throw In,Open Play
+Bayern Munich,Manuel Neuer,2,Dayotchanculle Upamecano,53,26,16.702694,,10.8,37.5,17.5,52.8,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,2,Noussair Mazraoui,53,32,15.098676,,50.5,71.2,64.6,76.6,From Throw In,Open Play
+Bayern Munich,Noussair Mazraoui,2,Dayotchanculle Upamecano,53,36,12.624183,Incomplete,53.4,63.4,65.5,67.0,From Throw In,Open Play
+Bayer Leverkusen,Robert Andrich,2,Alejandro Grimaldo García,53,41,22.308743,,78.7,18.6,100.9,16.4,From Throw In,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Florian Wirtz,53,44,13.0268955,Incomplete,110.4,15.7,107.5,28.4,From Throw In,Open Play
+Bayern Munich,Manuel Neuer,2,Sacha Boey,53,49,24.847736,,4.7,36.6,24.2,21.2,From Throw In,Open Play
+Bayern Munich,Sacha Boey,2,Leon Goretzka,53,56,9.1,,37.8,10.7,37.8,19.8,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,2,Sacha Boey,53,57,11.521285,,40.0,22.7,39.3,11.2,From Throw In,Open Play
+Bayern Munich,Sacha Boey,2,Jamal Musiala,54,0,12.0440855,,44.0,7.8,54.5,1.9,From Throw In,Open Play
+Bayern Munich,Jamal Musiala,2,Leon Goretzka,54,1,2.236068,Incomplete,54.6,2.0,56.8,2.4,From Throw In,Open Play
+Bayern Munich,Sacha Boey,2,Aleksandar Pavlović,54,10,10.206861,,53.9,0.1,47.2,7.8,From Throw In,Throw-in
+Bayern Munich,Aleksandar Pavlović,2,Leroy Sané,54,13,17.341568,,57.8,41.7,72.5,50.9,From Throw In,Open Play
+Bayern Munich,Leroy Sané,2,Dayotchanculle Upamecano,54,14,14.26359,,70.6,51.7,56.7,54.9,From Throw In,Open Play
+Bayern Munich,Dayotchanculle Upamecano,2,Harry Kane,54,17,45.484283,Incomplete,64.4,56.2,109.5,50.3,From Throw In,Open Play
+Bayern Munich,Leroy Sané,2,,54,51,34.776573,Incomplete,120.0,80.0,116.5,45.4,From Corner,Corner
+Bayern Munich,Leroy Sané,2,Jamal Musiala,55,0,7.640026,,94.8,80.0,92.9,72.6,From Throw In,Throw-in
+Bayern Munich,Leroy Sané,2,Min Jae Kim,55,4,36.249138,,78.8,63.7,71.0,28.3,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,2,Sacha Boey,55,7,11.011357,,72.5,26.7,81.6,20.5,From Throw In,Open Play
+Bayern Munich,Sacha Boey,2,Harry Kane,55,9,9.57549,,86.8,18.1,95.5,14.1,From Throw In,Open Play
+Bayern Munich,Harry Kane,2,Leon Goretzka,55,11,35.47746,Incomplete,91.2,17.0,117.6,40.7,From Throw In,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,2,Granit Xhaka,55,16,8.134495,,9.4,39.4,15.0,45.3,From Keeper,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Florian Wirtz,55,19,19.578049,,38.1,28.4,53.0,41.1,From Keeper,Open Play
+Bayern Munich,Noussair Mazraoui,2,Eric Dier,55,24,22.949074,,61.2,59.1,41.7,47.0,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Harry Kane,55,26,17.24297,,43.2,47.4,53.8,33.8,Regular Play,Open Play
+Bayern Munich,Harry Kane,2,Sacha Boey,55,30,25.880495,,64.4,27.2,71.8,2.4,Regular Play,Open Play
+Bayern Munich,Sacha Boey,2,Aleksandar Pavlović,55,35,21.006903,,77.6,6.4,62.4,20.9,Regular Play,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Eric Dier,55,39,18.122362,,63.3,26.9,62.4,45.0,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Leon Goretzka,55,43,9.89798,,63.3,43.4,68.2,34.8,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,2,Jamal Musiala,55,47,16.994116,,70.0,32.4,77.6,17.2,Regular Play,Open Play
+Bayern Munich,Jamal Musiala,2,Leroy Sané,55,54,8.348653,Incomplete,96.4,26.2,103.3,30.9,Regular Play,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Jamal Musiala,55,59,13.092364,,77.0,46.9,82.0,59.0,Regular Play,Open Play
+Bayern Munich,Jamal Musiala,2,Leroy Sané,56,2,8.516455,,86.7,58.9,89.0,50.7,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Noussair Mazraoui,56,6,17.72597,,91.3,56.5,105.2,67.5,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Leroy Sané,56,7,6.664083,,104.1,67.0,98.1,64.1,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Dayotchanculle Upamecano,56,10,12.9,,98.1,64.9,85.2,64.9,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,2,Leroy Sané,56,12,7.7336926,,86.8,67.1,91.8,61.2,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Jamal Musiala,56,15,15.420116,,92.3,51.0,104.6,41.7,Regular Play,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,2,Edmond Fayçal Tapsoba,56,27,22.271282,,9.9,43.1,22.3,61.6,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Josip Stanišić,56,33,5.6044626,,36.7,73.4,35.2,78.8,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Robert Andrich,56,35,11.400438,,33.4,76.4,33.3,65.0,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,2,Edmond Fayçal Tapsoba,56,35,13.58823,,33.3,65.0,43.3,74.2,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Amine Adli,56,42,5.872819,,75.3,63.6,71.0,59.6,Regular Play,Open Play
+Bayer Leverkusen,Amine Adli,2,Robert Andrich,56,44,14.5279045,,70.4,59.1,56.3,55.6,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,2,Jonathan Tah,56,47,10.914211,,58.9,53.4,56.3,42.8,Regular Play,Open Play
+Bayer Leverkusen,Jonathan Tah,2,Robert Andrich,56,50,3.5,,56.6,45.3,56.6,48.8,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,2,Edmond Fayçal Tapsoba,56,52,11.119802,,56.3,51.5,54.1,62.4,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Josip Stanišić,56,53,9.8234415,,54.1,65.0,57.8,74.1,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Amine Adli,56,58,7.640026,,65.5,59.6,72.9,57.7,Regular Play,Open Play
+Bayer Leverkusen,Amine Adli,2,Florian Wirtz,56,59,13.013839,,73.1,57.3,63.7,48.3,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Jonathan Tah,57,2,9.57549,,64.4,39.7,55.7,35.7,Regular Play,Open Play
+Bayer Leverkusen,Jonathan Tah,2,Florian Wirtz,57,6,14.340502,,71.8,31.4,80.5,20.0,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Robert Andrich,57,10,11.317244,,81.3,23.9,73.5,32.1,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,2,Florian Wirtz,57,12,5.7428217,,77.2,29.6,81.9,26.3,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Jonathan Tah,57,13,11.6559,,82.4,25.9,70.9,27.8,Regular Play,Open Play
+Bayer Leverkusen,Jonathan Tah,2,Florian Wirtz,57,15,17.3358,,70.9,27.8,85.2,37.6,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,2,Eric Dier,57,23,10.20049,,11.4,34.8,17.6,42.9,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Aleksandar Pavlović,57,27,11.292476,,19.8,44.1,30.2,48.5,Regular Play,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Leon Goretzka,57,30,25.177172,,29.3,29.3,35.1,4.8,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,2,Min Jae Kim,57,37,9.525755,,35.1,9.0,34.4,18.5,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Eric Dier,57,41,17.608236,,39.5,19.9,35.3,37.0,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Min Jae Kim,57,47,24.997,,43.5,47.6,45.7,22.7,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Jamal Musiala,57,52,16.058954,,49.2,19.8,56.7,5.6,Regular Play,Open Play
+Bayern Munich,Jamal Musiala,2,Aleksandar Pavlović,57,56,7.1112585,,55.6,11.4,56.0,18.5,Regular Play,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Eric Dier,57,58,23.664742,,52.5,19.8,41.4,40.7,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Dayotchanculle Upamecano,58,1,43.860004,Incomplete,44.0,47.8,79.1,74.1,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Amine Adli,58,3,13.179529,,41.0,6.0,49.7,15.9,Regular Play,Recovery
+Bayer Leverkusen,Amine Adli,2,Alejandro Grimaldo García,58,4,5.8309517,Incomplete,51.9,12.7,54.1,7.3,Regular Play,Open Play
+Bayern Munich,Dayotchanculle Upamecano,2,Noussair Mazraoui,58,6,3.0870697,,66.0,72.8,68.8,74.1,Regular Play,Interception
+Bayer Leverkusen,Alejandro Grimaldo García,2,Amine Adli,58,7,3.6124783,,51.3,6.0,47.7,5.7,Regular Play,Recovery
+Bayer Leverkusen,Amine Adli,2,Robert Andrich,58,8,8.9,,47.2,6.0,47.2,14.9,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,2,Granit Xhaka,58,11,6.8117547,,44.7,27.6,49.9,32.0,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Piero Martín Hincapié Reyna,58,13,17.808426,,49.9,24.4,46.6,6.9,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Alejandro Grimaldo García,58,15,11.399123,,48.0,6.0,59.3,4.5,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Granit Xhaka,58,18,11.331814,,64.5,4.9,60.0,15.3,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Josip Stanišić,58,21,35.58792,,63.7,14.9,66.2,50.4,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Florian Wirtz,58,25,6.868042,,71.8,48.2,78.4,46.3,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Nathan Tella,58,26,21.112318,,79.0,46.8,89.7,65.0,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,2,Eric Dier,58,43,7.262231,,8.6,25.0,14.3,29.5,From Keeper,Open Play
+Bayern Munich,Eric Dier,2,Aleksandar Pavlović,58,48,13.951702,,21.0,34.9,32.7,42.5,From Keeper,Open Play
+Bayern Munich,Aleksandar Pavlović,2,Dayotchanculle Upamecano,58,50,13.121357,,30.9,47.6,28.5,60.5,From Keeper,Open Play
+Bayern Munich,Dayotchanculle Upamecano,2,Manuel Neuer,58,53,23.447815,,28.6,60.0,8.0,48.8,From Keeper,Open Play
+Bayern Munich,Manuel Neuer,2,Sacha Boey,58,56,56.17553,Out,8.0,48.8,36.0,0.1,From Keeper,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Florian Wirtz,59,39,7.8025637,,86.3,80.0,86.5,72.2,From Throw In,Throw-in
+Bayer Leverkusen,Florian Wirtz,2,Josip Stanišić,59,40,8.321658,,87.1,72.2,91.6,79.2,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,2,Sacha Boey,59,45,4.438468,,8.9,8.5,13.2,9.6,Regular Play,Recovery
+Bayern Munich,Sacha Boey,2,Jamal Musiala,59,47,11.825819,,14.0,8.8,22.8,0.9,Regular Play,Open Play
+Bayern Munich,Jamal Musiala,2,Joshua Kimmich,59,48,18.151585,,20.6,1.6,14.8,18.8,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Eric Dier,59,51,21.003809,,12.6,25.8,17.6,46.2,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Noussair Mazraoui,59,57,14.988329,,38.0,60.0,45.1,73.2,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Eric Dier,60,0,18.335758,,44.7,72.9,30.5,61.3,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Min Jae Kim,60,2,29.837729,,30.5,61.3,29.0,31.5,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Sacha Boey,60,5,33.236275,,32.5,29.8,51.6,2.6,Regular Play,Open Play
+Bayern Munich,Sacha Boey,2,Jamal Musiala,60,12,6.1911225,,90.2,11.2,93.4,5.9,Regular Play,Open Play
+Bayern Munich,Jamal Musiala,2,Leon Goretzka,60,16,16.269297,,97.4,17.2,91.1,32.2,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,2,Thomas Müller,60,18,23.824778,,90.8,35.9,99.7,58.0,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,,60,22,22.39866,Incomplete,100.4,55.1,112.1,36.0,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Eric Dier,60,25,15.738488,,90.1,52.7,74.4,51.6,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Noussair Mazraoui,60,29,20.420088,,71.3,52.5,83.6,68.8,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Leroy Sané,60,31,6.931811,,84.7,64.2,87.8,58.0,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Noussair Mazraoui,60,32,5.6753855,,87.8,58.0,82.3,59.4,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Leroy Sané,60,33,12.701574,,85.7,58.4,97.5,63.1,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Jamal Musiala,60,42,5.748913,,96.0,52.8,100.4,49.1,Regular Play,Open Play
+Bayern Munich,Jamal Musiala,2,Thomas Müller,60,42,8.910667,Incomplete,100.4,49.1,109.2,50.5,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Jonathan Tah,60,49,11.111256,,6.9,17.0,7.4,28.1,Regular Play,Open Play
+Bayer Leverkusen,Jonathan Tah,2,Piero Martín Hincapié Reyna,60,50,16.949926,,8.3,24.7,7.0,7.8,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Florian Wirtz,60,52,50.0013,Incomplete,6.6,6.2,54.8,19.5,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Joshua Kimmich,60,55,11.710679,,65.3,60.6,77.0,60.1,Regular Play,Recovery
+Bayer Leverkusen,Granit Xhaka,2,Nathan Tella,60,58,21.343384,,40.9,21.1,53.4,3.8,Regular Play,Recovery
+Bayern Munich,Noussair Mazraoui,2,Eric Dier,61,2,11.962023,,51.2,73.4,46.5,62.4,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Joshua Kimmich,61,4,14.928162,,48.6,62.6,63.3,60.0,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Leroy Sané,61,8,22.68149,,64.4,58.3,86.1,51.7,Regular Play,Open Play
+Bayer Leverkusen,Robert Andrich,2,Amine Adli,61,12,15.841717,,35.4,33.9,46.8,44.9,Regular Play,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Granit Xhaka,61,45,6.720119,,53.4,52.2,57.4,46.8,From Free Kick,Free Kick
+Bayer Leverkusen,Granit Xhaka,2,Edmond Fayçal Tapsoba,61,46,12.228655,,57.4,46.8,49.7,56.3,From Free Kick,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Robert Andrich,61,48,8.1939,,49.7,56.3,53.0,63.8,From Free Kick,Open Play
+Bayer Leverkusen,Robert Andrich,2,Granit Xhaka,61,50,10.764757,,50.1,65.0,56.3,56.2,From Free Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Alejandro Grimaldo García,61,53,12.624579,,50.1,51.5,56.8,40.8,From Free Kick,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Jonathan Tah,61,55,13.103435,,55.7,37.6,53.4,24.7,From Free Kick,Open Play
+Bayer Leverkusen,Jonathan Tah,2,Piero Martín Hincapié Reyna,61,57,13.567977,,57.1,20.0,61.6,7.2,From Free Kick,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Florian Wirtz,61,59,37.3343,,62.1,3.2,98.5,11.5,From Free Kick,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Amine Adli,62,3,8.20061,,97.4,10.2,99.6,18.1,From Free Kick,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Amine Adli,62,6,4.6065173,,101.3,6.8,105.4,8.9,From Free Kick,Recovery
+Bayer Leverkusen,Amine Adli,2,Piero Martín Hincapié Reyna,62,9,13.5624485,,105.4,4.3,91.9,5.6,From Free Kick,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Alejandro Grimaldo García,62,11,11.292476,,91.9,5.6,96.3,16.0,From Free Kick,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,,62,43,37.5,Unknown,120.0,0.1,120.0,37.6,From Corner,Corner
+Bayer Leverkusen,Jonathan Tah,2,,62,51,28.18386,Incomplete,113.8,69.3,119.0,41.6,From Corner,Open Play
+Bayern Munich,Manuel Neuer,2,Leon Goretzka,63,2,8.345058,,4.0,36.6,10.0,30.8,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,2,Thomas Müller,63,4,23.409613,,43.0,22.3,55.0,2.2,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,Jamal Musiala,63,8,17.69124,,63.0,0.5,80.3,4.2,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,,63,49,51.729393,Incomplete,88.6,4.4,117.8,47.1,From Free Kick,Free Kick
+Bayer Leverkusen,Lukáš Hrádecký,2,Alejandro Grimaldo García,63,56,34.979424,,15.1,37.3,30.1,5.7,From Keeper,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Amine Adli,63,58,15.430165,,31.6,2.8,21.9,14.8,From Keeper,Open Play
+Bayer Leverkusen,Amine Adli,2,Granit Xhaka,63,59,24.758837,,24.9,12.4,49.5,15.2,From Keeper,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Amine Adli,64,1,10.231813,,49.5,15.2,45.7,24.7,From Keeper,Open Play
+Bayer Leverkusen,Amine Adli,2,Nathan Tella,64,4,17.381887,Pass Offside,58.2,22.1,74.4,28.4,From Keeper,Open Play
+Bayern Munich,Eric Dier,2,Harry Kane,65,6,62.00137,,41.4,49.2,97.5,22.8,From Free Kick,Free Kick
+Bayer Leverkusen,Jonathan Tah,2,Robert Andrich,65,11,11.510864,,20.1,41.1,26.6,50.6,Regular Play,Recovery
+Bayer Leverkusen,Robert Andrich,2,Granit Xhaka,65,12,11.314592,,28.3,50.4,36.2,42.3,Regular Play,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Piero Martín Hincapié Reyna,65,17,23.46508,,48.3,28.8,57.7,7.3,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Granit Xhaka,65,20,20.647518,Incomplete,71.5,5.0,72.9,25.6,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,2,Leroy Sané,65,22,12.065239,,47.2,54.5,53.8,64.6,Regular Play,Recovery
+Bayern Munich,Jamal Musiala,2,Harry Kane,65,30,26.004807,,58.9,73.2,84.9,73.7,Regular Play,Open Play
+Bayern Munich,Harry Kane,2,Leroy Sané,65,35,20.496342,Incomplete,100.4,70.6,107.3,51.3,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Leon Goretzka,66,27,29.896488,,120.0,80.0,117.6,50.2,From Corner,Corner
+Bayer Leverkusen,Jonathan Tah,2,Lukáš Hrádecký,66,56,6.264982,,6.8,35.0,5.9,41.2,From Goal Kick,Goal Kick
+Bayer Leverkusen,Lukáš Hrádecký,2,Amine Adli,66,58,50.253757,Unknown,7.2,41.9,56.0,29.9,From Goal Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Florian Wirtz,67,14,14.65401,,55.9,26.2,61.6,12.7,From Free Kick,Free Kick
+Bayern Munich,Joshua Kimmich,2,Sacha Boey,67,30,16.676031,,79.2,55.0,83.9,71.0,From Free Kick,Free Kick
+Bayern Munich,Sacha Boey,2,Thomas Müller,67,32,16.111176,,85.4,71.8,101.3,74.4,From Free Kick,Open Play
+Bayern Munich,Thomas Müller,2,Joshua Kimmich,67,34,22.844255,,102.9,73.9,83.4,62.0,From Free Kick,Open Play
+Bayern Munich,Joshua Kimmich,2,Leroy Sané,67,37,13.509256,,83.4,62.0,91.1,50.9,From Free Kick,Open Play
+Bayern Munich,Leroy Sané,2,Joshua Kimmich,67,38,16.87513,,91.1,50.9,84.2,66.3,From Free Kick,Open Play
+Bayern Munich,Joshua Kimmich,2,Thomas Müller,67,40,18.501081,,87.6,67.4,104.6,74.7,From Free Kick,Open Play
+Bayern Munich,Thomas Müller,2,Joshua Kimmich,67,42,17.86309,,104.0,73.9,89.0,64.2,From Free Kick,Open Play
+Bayern Munich,Joshua Kimmich,2,Noussair Mazraoui,67,46,22.365152,,83.6,50.7,89.4,29.1,From Free Kick,Open Play
+Bayern Munich,Noussair Mazraoui,2,Min Jae Kim,67,48,11.315918,,86.3,28.9,75.0,28.3,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,2,Eric Dier,67,50,22.926403,,71.0,29.8,72.1,52.7,From Free Kick,Open Play
+Bayern Munich,Eric Dier,2,Sacha Boey,67,53,13.74409,,72.2,55.0,81.3,65.3,From Free Kick,Open Play
+Bayern Munich,Sacha Boey,2,Thomas Müller,67,55,14.698639,,83.8,69.5,98.1,72.9,From Free Kick,Open Play
+Bayern Munich,Thomas Müller,2,Sacha Boey,67,58,8.528775,,94.2,72.8,85.7,72.1,From Free Kick,Open Play
+Bayern Munich,Sacha Boey,2,Eric Dier,67,59,22.005682,,83.2,73.7,62.7,65.7,From Free Kick,Open Play
+Bayern Munich,Eric Dier,2,Min Jae Kim,68,2,32.27414,,62.7,63.9,57.8,32.0,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,2,Eric Dier,68,7,16.504848,,60.1,32.7,59.7,49.2,From Free Kick,Open Play
+Bayern Munich,Eric Dier,2,Thomas Müller,68,9,16.702694,,59.8,50.7,72.1,62.0,From Free Kick,Open Play
+Bayern Munich,Thomas Müller,2,Leroy Sané,68,12,16.92838,,75.0,58.9,83.9,44.5,From Free Kick,Open Play
+Bayern Munich,Leroy Sané,2,Jamal Musiala,68,14,26.431988,Incomplete,85.6,44.7,108.5,31.5,From Free Kick,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Jeremie Frimpong,68,22,9.962429,,26.4,69.3,32.2,77.4,Regular Play,Open Play
+Bayer Leverkusen,Jeremie Frimpong,2,Josip Stanišić,68,23,8.409518,,33.6,76.8,34.0,68.4,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Jeremie Frimpong,68,25,22.165289,Incomplete,34.9,71.1,55.2,80.0,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Joshua Kimmich,68,31,16.484236,,48.6,6.4,64.4,11.1,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Min Jae Kim,68,37,16.352676,,62.7,14.7,50.6,25.7,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Eric Dier,68,39,13.9,,52.5,27.3,52.5,41.2,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Leon Goretzka,68,42,15.880806,,56.7,37.5,64.9,23.9,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,2,Joshua Kimmich,68,46,9.102198,,63.5,26.9,63.7,36.0,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Leon Goretzka,68,47,4.1773195,,63.1,33.0,59.0,32.2,Regular Play,Open Play
+Bayern Munich,Leon Goretzka,2,Eric Dier,68,50,11.800424,,57.5,43.3,54.1,54.6,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Joshua Kimmich,68,53,23.83212,,55.7,49.1,62.3,26.2,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Harry Kane,69,2,5.903389,,95.3,19.8,90.0,22.4,Regular Play,Open Play
+Bayern Munich,Harry Kane,2,Sacha Boey,69,3,34.508114,,90.0,23.8,95.9,57.8,Regular Play,Open Play
+Bayern Munich,Sacha Boey,2,Thomas Müller,69,7,11.74436,,96.0,56.2,107.3,59.4,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,,69,8,17.70706,Incomplete,107.3,59.4,104.6,41.9,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,Eric Dier,69,16,25.217455,,86.1,80.0,62.7,70.6,From Throw In,Throw-in
+Bayern Munich,Eric Dier,2,Min Jae Kim,69,19,23.608896,,62.7,69.3,53.4,47.6,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,2,Leon Goretzka,69,21,19.085073,,53.4,47.6,65.2,32.6,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,2,Eric Dier,69,25,35.850384,,65.2,32.6,70.2,68.1,From Throw In,Open Play
+Bayern Munich,Eric Dier,2,,69,30,32.970592,Incomplete,91.8,64.6,107.3,35.5,From Throw In,Open Play
+Bayer Leverkusen,Amine Adli,2,Florian Wirtz,69,33,6.129437,Incomplete,30.5,32.8,33.4,27.4,From Throw In,Recovery
+Bayern Munich,Joshua Kimmich,2,Leon Goretzka,69,34,18.488916,,86.7,52.7,81.7,34.9,From Throw In,Interception
+Bayern Munich,Leon Goretzka,2,Jamal Musiala,69,36,12.822247,,81.7,34.9,91.3,26.4,From Throw In,Open Play
+Bayern Munich,Jamal Musiala,2,Noussair Mazraoui,69,38,21.122736,,89.1,27.2,101.5,10.1,From Throw In,Open Play
+Bayern Munich,Noussair Mazraoui,2,Jamal Musiala,69,41,8.631338,,105.5,11.8,104.0,20.3,From Throw In,Open Play
+Bayern Munich,Min Jae Kim,2,Leroy Sané,69,53,19.840363,,63.0,57.3,78.8,69.3,From Throw In,Open Play
+Bayern Munich,Leroy Sané,2,Joshua Kimmich,69,57,9.90202,,73.3,56.7,69.9,47.4,From Throw In,Open Play
+Bayern Munich,Joshua Kimmich,2,Leon Goretzka,69,59,21.21509,,69.9,47.4,70.7,26.2,From Throw In,Open Play
+Bayern Munich,Leon Goretzka,2,Noussair Mazraoui,70,3,17.708755,,90.8,18.7,96.4,1.9,From Throw In,Open Play
+Bayern Munich,Noussair Mazraoui,2,Joshua Kimmich,70,7,19.6901,,93.4,6.7,78.7,19.8,From Throw In,Open Play
+Bayern Munich,Joshua Kimmich,2,Eric Dier,70,11,38.4,,72.9,18.8,72.9,57.2,From Throw In,Open Play
+Bayern Munich,Eric Dier,2,Harry Kane,70,17,29.751303,Incomplete,91.8,64.4,110.3,41.1,From Throw In,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,2,Amine Adli,71,5,59.205406,Incomplete,17.7,26.7,76.9,25.9,From Free Kick,Free Kick
+Bayern Munich,Jamal Musiala,2,Mathys Tel,71,10,7.8409185,,56.0,41.5,63.8,40.7,Regular Play,Recovery
+Bayern Munich,Mathys Tel,2,Leroy Sané,71,18,20.702173,,92.3,29.8,92.0,50.5,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Joshua Kimmich,71,19,9.867117,,92.0,50.5,89.0,41.1,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Sacha Boey,71,20,18.950462,,89.0,41.1,102.4,54.5,Regular Play,Open Play
+Bayern Munich,Sacha Boey,2,,71,23,11.428473,Incomplete,112.7,55.4,109.6,44.4,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Alejandro Grimaldo García,71,29,2.4839485,Unknown,41.4,17.0,43.3,18.6,Regular Play,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Robert Andrich,72,3,8.657945,,50.1,15.5,49.1,24.1,From Free Kick,Free Kick
+Bayer Leverkusen,Robert Andrich,2,Piero Martín Hincapié Reyna,72,4,10.104454,,49.7,23.6,49.4,13.5,From Free Kick,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Alejandro Grimaldo García,72,8,11.607756,,47.1,9.1,57.8,4.6,From Free Kick,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Florian Wirtz,72,9,12.880994,,57.7,4.3,63.3,15.9,From Free Kick,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Granit Xhaka,72,10,8.820431,,62.2,16.7,61.6,25.5,From Free Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Florian Wirtz,72,12,10.100495,,65.2,25.8,65.1,15.7,From Free Kick,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Amine Adli,72,13,5.5946403,,66.2,16.4,71.3,14.1,From Free Kick,Open Play
+Bayer Leverkusen,Amine Adli,2,Florian Wirtz,72,14,5.7428217,,71.3,14.1,68.0,18.8,From Free Kick,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Amine Adli,72,15,6.747592,,68.4,18.9,72.7,13.7,From Free Kick,Open Play
+Bayer Leverkusen,Amine Adli,2,Alejandro Grimaldo García,72,16,7.8600254,,78.3,8.6,84.6,3.9,From Free Kick,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Amine Adli,72,17,7.3552704,,84.6,3.9,79.3,9.0,From Free Kick,Open Play
+Bayer Leverkusen,Amine Adli,2,Florian Wirtz,72,18,10.604244,,79.3,9.0,79.0,19.6,From Free Kick,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Alejandro Grimaldo García,72,20,9.1268835,,84.6,20.4,93.7,21.1,From Free Kick,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Amine Adli,72,21,9.013878,,93.7,21.1,87.9,14.2,From Free Kick,Open Play
+Bayer Leverkusen,Amine Adli,2,Florian Wirtz,72,24,9.090654,,95.4,8.9,89.6,15.9,From Free Kick,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Amine Adli,72,25,9.829039,,89.7,15.9,96.7,9.0,From Free Kick,Open Play
+Bayer Leverkusen,Amine Adli,2,Piero Martín Hincapié Reyna,72,25,20.227703,,96.7,9.0,77.1,4.0,From Free Kick,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Edmond Fayçal Tapsoba,72,29,42.30981,,70.9,4.3,51.5,41.9,From Free Kick,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Josip Stanišić,72,33,24.673265,,42.1,49.7,64.7,59.6,From Free Kick,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Granit Xhaka,72,39,4.767599,,72.9,60.3,72.1,55.6,From Free Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Alejandro Grimaldo García,72,42,10.7912,,73.6,53.3,79.4,44.2,From Free Kick,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Amine Adli,72,44,13.489255,,81.0,40.1,94.0,43.7,From Free Kick,Open Play
+Bayer Leverkusen,Amine Adli,2,Florian Wirtz,72,46,16.016241,,94.4,37.6,90.0,22.2,From Free Kick,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Granit Xhaka,72,50,19.361044,,96.7,25.0,100.9,43.9,From Free Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Jeremie Frimpong,72,51,10.592922,,101.4,43.9,100.0,54.4,From Free Kick,Open Play
+Bayern Munich,Manuel Neuer,2,Eric Dier,73,9,10.121264,,5.2,41.2,14.0,46.2,From Goal Kick,Goal Kick
+Bayern Munich,Eric Dier,2,Joshua Kimmich,73,9,15.802848,,15.5,47.0,31.3,47.3,From Goal Kick,Open Play
+Bayern Munich,Joshua Kimmich,2,Sacha Boey,73,11,15.749603,,31.5,47.6,28.2,63.0,From Goal Kick,Open Play
+Bayern Munich,Sacha Boey,2,Eric Dier,73,15,12.709839,,27.9,63.7,27.4,51.0,From Goal Kick,Open Play
+Bayern Munich,Eric Dier,2,Min Jae Kim,73,17,25.459183,,29.6,45.6,41.7,23.2,From Goal Kick,Open Play
+Bayern Munich,Min Jae Kim,2,Joshua Kimmich,73,22,12.837834,,58.0,21.0,63.5,32.6,From Goal Kick,Open Play
+Bayern Munich,Joshua Kimmich,2,Thomas Müller,73,26,13.382451,,70.2,31.3,75.7,19.1,From Goal Kick,Open Play
+Bayern Munich,Thomas Müller,2,Noussair Mazraoui,73,30,14.182384,,88.6,7.8,101.1,1.1,From Goal Kick,Open Play
+Bayern Munich,Noussair Mazraoui,2,Jamal Musiala,73,33,11.447707,,101.0,4.8,98.2,15.9,From Goal Kick,Open Play
+Bayern Munich,Jamal Musiala,2,Noussair Mazraoui,73,34,8.229824,,98.1,17.6,106.3,18.3,From Goal Kick,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Amine Adli,73,39,37.90475,Incomplete,7.0,66.1,44.9,65.5,From Goal Kick,Open Play
+Bayern Munich,Min Jae Kim,2,Thomas Müller,73,42,18.852057,,74.7,14.3,88.9,1.9,From Goal Kick,Open Play
+Bayern Munich,Thomas Müller,2,Noussair Mazraoui,73,45,5.3460264,,91.1,2.6,96.4,3.3,From Goal Kick,Open Play
+Bayern Munich,Noussair Mazraoui,2,Mathys Tel,73,48,8.614523,,94.8,10.7,93.4,19.2,From Goal Kick,Open Play
+Bayern Munich,Mathys Tel,2,Joshua Kimmich,73,48,5.8694124,,93.4,19.2,87.6,18.3,From Goal Kick,Open Play
+Bayern Munich,Joshua Kimmich,2,Thomas Müller,73,49,18.82817,,87.6,18.3,100.3,4.4,From Goal Kick,Open Play
+Bayern Munich,Thomas Müller,2,Leroy Sané,73,53,46.74024,,97.7,6.8,91.3,53.1,From Goal Kick,Open Play
+Bayer Leverkusen,Robert Andrich,2,Jonathan Tah,74,27,6.519202,,54.2,15.2,53.7,21.7,From Free Kick,Free Kick
+Bayer Leverkusen,Jonathan Tah,2,Lukáš Hrádecký,74,31,21.608562,,25.9,22.9,11.6,39.1,From Free Kick,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,2,Edmond Fayçal Tapsoba,74,34,17.249058,,13.8,41.3,12.5,58.5,From Free Kick,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Granit Xhaka,74,36,10.387012,,12.5,58.5,22.0,54.3,From Free Kick,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Josip Stanišić,74,40,20.580088,,32.2,58.7,42.7,76.4,From Free Kick,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Jeremie Frimpong,74,44,14.665947,,71.4,69.3,82.4,79.0,From Free Kick,Open Play
+Bayer Leverkusen,Jeremie Frimpong,2,Amine Adli,74,49,8.032434,,72.4,70.5,69.8,62.9,From Free Kick,Open Play
+Bayer Leverkusen,Amine Adli,2,Edmond Fayçal Tapsoba,74,50,16.504848,,71.0,62.5,54.5,62.1,From Free Kick,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Piero Martín Hincapié Reyna,74,53,41.59435,,54.5,62.1,51.7,20.6,From Free Kick,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Alejandro Grimaldo García,74,56,17.362316,,55.9,14.8,70.3,5.1,From Free Kick,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Piero Martín Hincapié Reyna,74,58,17.678236,,70.3,4.6,53.9,11.2,From Free Kick,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Florian Wirtz,75,0,9.304837,,53.9,11.2,63.2,11.5,From Free Kick,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Florian Wirtz,75,17,11.057124,,65.5,0.1,70.0,10.2,From Throw In,Throw-in
+Bayer Leverkusen,Florian Wirtz,2,Alejandro Grimaldo García,75,18,5.7271285,,70.3,9.0,69.1,3.4,From Throw In,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Amine Adli,75,19,9.2,,69.1,3.4,78.3,3.4,From Throw In,Open Play
+Bayern Munich,Sacha Boey,2,Eric Dier,75,21,19.060167,,41.9,72.8,30.4,57.6,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Joshua Kimmich,75,26,16.682026,,28.2,52.0,38.0,38.5,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Manuel Neuer,75,30,20.45605,,34.8,28.6,14.7,32.4,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,2,Sacha Boey,75,32,54.311142,Out,12.1,29.0,34.0,78.7,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Amine Adli,75,50,10.371114,,85.3,0.1,93.3,6.7,From Throw In,Throw-in
+Bayer Leverkusen,Amine Adli,2,Florian Wirtz,75,54,12.414508,,87.1,4.0,99.5,3.4,From Throw In,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Amine Adli,75,56,8.376157,,99.5,3.4,92.5,8.0,From Throw In,Open Play
+Bayer Leverkusen,Amine Adli,2,Alejandro Grimaldo García,75,58,7.915807,Incomplete,93.8,8.6,97.3,15.7,From Throw In,Open Play
+Bayern Munich,Sacha Boey,2,Joshua Kimmich,76,23,20.44358,,30.2,64.9,48.7,56.2,From Free Kick,Free Kick
+Bayern Munich,Joshua Kimmich,2,Min Jae Kim,76,25,26.946243,,49.1,55.4,42.4,29.3,From Free Kick,Open Play
+Bayern Munich,Min Jae Kim,2,Noussair Mazraoui,76,27,19.166899,,44.6,27.3,55.0,11.2,From Free Kick,Open Play
+Bayern Munich,Noussair Mazraoui,2,Jamal Musiala,76,29,14.243595,,55.0,11.2,66.2,2.4,From Free Kick,Open Play
+Bayern Munich,Noussair Mazraoui,2,Min Jae Kim,76,36,21.47417,,56.4,4.2,42.9,20.9,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Leroy Sané,76,38,37.063324,,45.4,25.1,64.1,57.1,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Min Jae Kim,76,44,23.75079,,50.9,42.3,57.2,19.4,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Noussair Mazraoui,76,47,14.200352,,62.7,15.8,70.6,4.0,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Min Jae Kim,76,51,14.262188,,70.7,15.7,57.2,11.1,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Joshua Kimmich,76,53,15.3,,57.2,11.1,57.2,26.4,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Eric Dier,76,55,29.035324,,56.8,30.8,59.6,59.7,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Mathys Tel,76,59,22.683254,,65.2,60.1,86.5,52.3,Regular Play,Open Play
+Bayern Munich,Mathys Tel,2,Eric Dier,77,3,13.870832,,76.3,71.5,64.1,64.9,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Min Jae Kim,77,7,30.424498,,64.1,61.9,57.5,32.2,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Noussair Mazraoui,77,9,15.425303,,57.5,32.2,68.8,21.7,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Thomas Müller,77,12,15.380507,,76.9,16.5,80.3,1.5,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,Min Jae Kim,77,16,26.766024,,78.4,4.0,63.3,26.1,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Eric Dier,77,21,21.500233,,77.4,43.4,77.3,64.9,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Harry Kane,77,26,18.252123,Incomplete,93.0,64.9,105.5,51.6,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Min Jae Kim,77,30,18.952572,,70.4,74.1,56.8,60.9,Regular Play,Recovery
+Bayern Munich,Min Jae Kim,2,Eric Dier,77,33,16.144348,,56.8,60.9,68.8,71.7,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Joshua Kimmich,77,37,21.742355,,64.2,63.7,55.0,44.0,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Noussair Mazraoui,77,40,7.5960517,,51.4,38.4,54.1,31.3,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Jamal Musiala,77,43,6.8154235,,64.9,24.5,71.5,26.2,Regular Play,Open Play
+Bayern Munich,Jamal Musiala,2,Noussair Mazraoui,77,44,7.2138753,,71.0,26.2,66.0,21.0,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Thomas Müller,77,46,14.674127,,72.5,16.6,76.2,2.4,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,Joshua Kimmich,77,49,24.531204,,73.5,6.8,64.2,29.5,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Eric Dier,77,55,22.584951,,77.3,50.3,86.1,71.1,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Leroy Sané,77,58,16.84666,,83.1,70.0,89.7,54.5,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Mathys Tel,78,0,6.511528,,88.5,61.2,92.9,66.0,Regular Play,Open Play
+Bayern Munich,Mathys Tel,2,Sacha Boey,78,8,17.542234,,91.9,55.7,102.2,69.9,Regular Play,Open Play
+Bayern Munich,Sacha Boey,2,Eric Dier,78,11,22.586943,,102.2,69.9,79.8,67.0,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Min Jae Kim,78,14,29.630558,,79.8,67.0,70.4,38.9,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Thomas Müller,78,16,10.833744,,72.5,36.0,76.9,26.1,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,Harry Kane,78,21,7.808969,,98.1,24.5,96.8,32.2,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Sacha Boey,78,25,34.433125,Incomplete,112.4,14.1,116.4,48.3,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,,78,49,31.42499,Incomplete,120.0,80.0,117.2,48.7,From Corner,Corner
+Bayern Munich,Sacha Boey,2,Jamal Musiala,78,53,12.775759,,90.8,31.2,94.9,19.1,From Corner,Recovery
+Bayern Munich,Jamal Musiala,2,Sacha Boey,78,56,9.642613,,91.2,19.9,83.9,26.2,From Corner,Open Play
+Bayern Munich,Sacha Boey,2,Joshua Kimmich,79,1,20.048191,,83.2,55.7,93.5,72.9,From Corner,Open Play
+Bayern Munich,Joshua Kimmich,2,Min Jae Kim,79,5,39.265762,,91.5,70.4,74.1,35.2,From Corner,Open Play
+Bayern Munich,Min Jae Kim,2,Noussair Mazraoui,79,11,13.85388,,83.8,28.3,94.5,19.5,From Corner,Open Play
+Bayern Munich,Noussair Mazraoui,2,Jamal Musiala,79,13,13.461798,,95.3,15.7,98.4,2.6,From Corner,Open Play
+Bayern Munich,Jamal Musiala,2,Thomas Müller,79,15,48.676586,Out,96.3,6.2,119.3,49.1,From Corner,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,2,Amine Adli,79,53,64.18863,Incomplete,7.0,38.9,68.7,21.2,From Goal Kick,Goal Kick
+Bayern Munich,Eric Dier,2,Harry Kane,79,56,12.998846,Incomplete,51.4,58.9,63.8,55.0,From Goal Kick,Recovery
+Bayer Leverkusen,Robert Andrich,2,Jeremie Frimpong,79,57,19.44942,Incomplete,56.3,25.1,73.1,34.9,From Goal Kick,Recovery
+Bayern Munich,Noussair Mazraoui,2,Min Jae Kim,79,59,14.924142,,47.0,45.2,36.7,56.0,Regular Play,Interception
+Bayern Munich,Min Jae Kim,2,Manuel Neuer,80,2,27.765085,,34.4,55.7,11.5,40.0,Regular Play,Open Play
+Bayern Munich,Manuel Neuer,2,Eric Dier,80,6,21.708294,,13.0,48.3,21.2,68.4,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Leroy Sané,80,9,21.519526,,21.2,68.4,42.2,63.7,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Thomas Müller,80,19,19.023407,,71.3,29.3,86.3,17.6,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,Jamal Musiala,80,22,13.060245,,87.1,23.8,97.5,15.9,Regular Play,Open Play
+Bayern Munich,Jamal Musiala,2,Mathys Tel,80,24,14.616771,,97.5,15.9,112.1,15.2,Regular Play,Open Play
+Bayern Munich,Mathys Tel,2,,80,28,2.7294688,Incomplete,118.2,10.3,117.8,13.0,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Eric Dier,81,12,33.593452,Incomplete,120.0,0.1,116.4,33.5,From Corner,Corner
+Bayer Leverkusen,Lukáš Hrádecký,2,Florian Wirtz,82,24,81.16514,Incomplete,7.0,36.8,86.3,19.5,From Goal Kick,Goal Kick
+Bayern Munich,Min Jae Kim,2,Raphaël Adelino José Guerreiro,82,30,18.201649,,33.8,60.6,41.9,76.9,Regular Play,Recovery
+Bayern Munich,Raphaël Adelino José Guerreiro,2,Leroy Sané,82,32,12.702756,,43.6,76.6,50.6,66.0,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Eric Dier,82,33,28.245531,,51.0,66.0,30.1,47.0,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Leroy Sané,82,35,14.182031,,30.1,47.0,41.3,55.7,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Min Jae Kim,82,36,10.278619,,38.9,57.1,29.1,60.2,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Raphaël Adelino José Guerreiro,82,38,19.304144,,29.6,61.5,43.2,75.2,Regular Play,Open Play
+Bayern Munich,Raphaël Adelino José Guerreiro,2,Min Jae Kim,82,40,11.715375,,34.9,70.7,27.4,61.7,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Joshua Kimmich,82,42,12.25765,,27.4,61.7,35.5,52.5,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Min Jae Kim,82,43,11.395174,,35.5,52.5,27.1,60.2,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Joshua Kimmich,82,46,14.983324,,27.1,60.2,34.0,46.9,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Noussair Mazraoui,82,47,33.48612,,34.0,46.9,47.6,16.3,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Mathys Tel,82,52,16.54237,,56.8,11.2,70.2,1.5,Regular Play,Open Play
+Bayern Munich,Mathys Tel,2,Leroy Sané,82,56,20.110197,,64.8,24.9,75.7,41.8,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Thomas Müller,83,1,23.382257,,78.0,30.4,91.2,11.1,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,,83,4,29.10292,Incomplete,93.7,17.2,112.4,39.5,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Eric Dier,83,34,39.537956,Incomplete,120.0,80.0,113.5,41.0,From Corner,Corner
+Bayer Leverkusen,Lukáš Hrádecký,2,Florian Wirtz,84,23,62.581547,Incomplete,6.3,36.7,66.5,19.6,From Free Kick,Free Kick
+Bayern Munich,Eric Dier,2,Jean-Eric Maxim Choupo-Moting,84,27,18.4,,53.6,60.5,72.0,60.5,Regular Play,Recovery
+Bayern Munich,Thomas Müller,2,Mathys Tel,84,30,34.75356,,64.1,49.6,75.0,16.6,Regular Play,Open Play
+Bayern Munich,Mathys Tel,2,Noussair Mazraoui,84,38,10.176934,,86.1,22.4,95.5,18.5,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Thomas Müller,84,41,15.0894,,92.6,25.1,103.9,15.1,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,Joshua Kimmich,84,47,22.39866,,110.3,16.5,93.4,31.2,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Leroy Sané,84,49,20.802164,,93.4,31.2,93.7,52.0,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Raphaël Adelino José Guerreiro,84,52,2.529822,Incomplete,93.1,53.4,95.5,54.2,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Raphaël Adelino José Guerreiro,84,56,33.351612,,80.2,51.0,107.4,70.3,Regular Play,Open Play
+Bayern Munich,Raphaël Adelino José Guerreiro,2,Leroy Sané,85,0,12.306909,,103.3,70.4,111.8,61.5,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Raphaël Adelino José Guerreiro,85,6,11.442465,,103.9,70.7,92.6,68.9,Regular Play,Open Play
+Bayern Munich,Raphaël Adelino José Guerreiro,2,Joshua Kimmich,85,8,12.133425,,92.6,68.9,97.5,57.8,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Leroy Sané,85,11,3.4058774,Incomplete,91.3,73.7,91.5,70.3,Regular Play,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,2,Florian Wirtz,85,13,15.897799,,17.2,10.9,32.9,8.4,Regular Play,Recovery
+Bayern Munich,Eric Dier,2,Manuel Neuer,85,21,34.662518,,30.1,77.3,11.9,47.8,Regular Play,Recovery
+Bayern Munich,Manuel Neuer,2,Min Jae Kim,85,27,17.98249,,11.9,47.8,20.3,31.9,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Joshua Kimmich,85,29,17.687567,,41.8,32.4,50.5,47.8,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Mathys Tel,85,35,25.997692,,70.6,29.7,78.4,4.9,Regular Play,Open Play
+Bayern Munich,Mathys Tel,2,Min Jae Kim,85,43,23.461031,,81.6,19.8,62.7,33.7,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Eric Dier,85,45,16.413713,,62.7,36.4,70.2,51.0,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Thomas Müller,85,48,16.776472,,70.4,53.8,85.2,61.7,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,Joshua Kimmich,85,52,6.661081,,79.6,52.1,75.7,46.7,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Mathys Tel,85,54,17.67767,,75.7,46.7,84.2,31.2,Regular Play,Open Play
+Bayern Munich,Mathys Tel,2,Eric Dier,85,58,22.69912,,77.0,37.0,74.0,59.5,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Thomas Müller,86,2,10.692988,,76.3,61.2,86.0,65.7,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,Jean-Eric Maxim Choupo-Moting,86,3,19.168985,,85.6,66.0,99.5,52.8,Regular Play,Open Play
+Bayern Munich,Jean-Eric Maxim Choupo-Moting,2,Eric Dier,86,7,13.21363,,85.4,55.6,72.2,56.2,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Raphaël Adelino José Guerreiro,86,10,25.522148,,72.2,56.2,91.5,72.9,Regular Play,Open Play
+Bayern Munich,Raphaël Adelino José Guerreiro,2,Leroy Sané,86,13,15.016324,,91.8,65.9,91.1,50.9,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Thomas Müller,86,14,23.950783,,91.1,50.9,106.9,68.9,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,Mathys Tel,86,17,24.988398,,105.5,68.8,107.6,43.9,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Thomas Müller,86,24,18.201649,,89.6,57.1,97.7,73.4,Regular Play,Recovery
+Bayern Munich,Thomas Müller,2,Raphaël Adelino José Guerreiro,86,28,10.5,,95.5,75.0,85.0,75.0,Regular Play,Open Play
+Bayern Munich,Raphaël Adelino José Guerreiro,2,Min Jae Kim,86,31,30.545868,,83.4,72.8,69.5,45.6,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Joshua Kimmich,86,33,11.706836,,69.5,45.6,76.2,36.0,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Noussair Mazraoui,86,35,32.966194,,77.9,34.8,82.8,2.2,Regular Play,Open Play
+Bayern Munich,Noussair Mazraoui,2,Min Jae Kim,86,39,29.634607,,73.9,5.3,53.4,26.7,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Joshua Kimmich,86,48,8.01561,,64.4,25.7,72.4,26.2,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Eric Dier,86,48,19.771696,,71.3,26.1,58.9,41.5,Regular Play,Open Play
+Bayern Munich,Eric Dier,2,Leroy Sané,86,51,22.078043,,61.5,42.8,76.5,59.0,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Thomas Müller,86,54,12.903488,,77.3,60.6,90.2,60.9,Regular Play,Open Play
+Bayern Munich,Thomas Müller,2,Raphaël Adelino José Guerreiro,86,57,11.031773,,92.0,64.9,99.7,72.8,Regular Play,Open Play
+Bayern Munich,Raphaël Adelino José Guerreiro,2,Leroy Sané,87,1,13.3240385,,96.6,66.0,92.9,53.2,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Joshua Kimmich,87,3,3.2572994,Incomplete,92.3,53.8,91.3,50.7,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Jonas Hofmann,87,5,4.4102154,,29.6,25.9,27.2,22.2,Regular Play,Recovery
+Bayer Leverkusen,Jonas Hofmann,2,Florian Wirtz,87,7,9.741663,,29.9,23.0,39.2,25.9,Regular Play,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Jonas Hofmann,87,8,14.39618,,44.3,23.9,48.4,10.1,Regular Play,Open Play
+Bayer Leverkusen,Jonas Hofmann,2,Florian Wirtz,87,12,15.980614,Incomplete,57.4,7.9,68.7,19.2,Regular Play,Open Play
+Bayern Munich,Min Jae Kim,2,Leroy Sané,87,15,10.917875,,64.8,68.2,70.0,58.6,Regular Play,Open Play
+Bayern Munich,Leroy Sané,2,Joshua Kimmich,87,18,18.133945,,69.9,58.6,67.7,40.6,Regular Play,Open Play
+Bayern Munich,Joshua Kimmich,2,Mathys Tel,87,20,21.819487,Incomplete,72.2,34.9,80.2,14.6,Regular Play,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Jeremie Frimpong,87,30,5.632051,,103.6,47.7,104.2,53.3,From Counter,Open Play
+Bayer Leverkusen,Jonas Hofmann,2,Florian Wirtz,88,43,3.104835,,120.0,80.0,119.2,77.0,From Corner,Corner
+Bayer Leverkusen,Florian Wirtz,2,Josip Stanišić,88,45,28.005892,,119.2,77.0,94.5,63.8,From Corner,Open Play
+Bayer Leverkusen,Josip Stanišić,2,Jonas Hofmann,88,49,12.083046,,96.6,66.4,90.8,77.0,From Corner,Open Play
+Bayer Leverkusen,Jonas Hofmann,2,Edmond Fayçal Tapsoba,88,50,30.32227,,90.8,77.0,63.8,63.2,From Corner,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Jonas Hofmann,88,55,18.258423,,58.8,65.5,72.9,77.1,From Corner,Open Play
+Bayer Leverkusen,Jonas Hofmann,2,Granit Xhaka,88,56,11.700427,,72.9,77.1,76.6,66.0,From Corner,Open Play
+Bayer Leverkusen,Granit Xhaka,2,Jonas Hofmann,88,59,12.712985,,84.2,74.6,96.3,78.5,From Corner,Open Play
+Bayer Leverkusen,Jonas Hofmann,2,Florian Wirtz,89,0,15.802848,,96.3,78.5,88.6,64.7,From Corner,Open Play
+Bayer Leverkusen,Florian Wirtz,2,Jeremie Frimpong,89,1,12.5,Pass Offside,88.6,64.7,101.1,64.7,From Corner,Open Play
+Bayern Munich,Manuel Neuer,2,Min Jae Kim,89,59,17.802528,,23.5,19.9,40.8,15.7,From Free Kick,Free Kick
+Bayern Munich,Min Jae Kim,2,Eric Dier,90,2,35.721283,,41.9,17.2,54.3,50.7,From Free Kick,Open Play
+Bayern Munich,Eric Dier,2,Raphaël Adelino José Guerreiro,90,6,23.892467,,58.0,53.8,70.6,74.1,From Free Kick,Open Play
+Bayern Munich,Raphaël Adelino José Guerreiro,2,Leroy Sané,90,9,10.46948,,67.8,73.7,72.2,64.2,From Free Kick,Open Play
+Bayern Munich,Leroy Sané,2,Thomas Müller,90,12,27.065845,,64.1,52.8,69.1,26.2,From Free Kick,Open Play
+Bayern Munich,Thomas Müller,2,Jean-Eric Maxim Choupo-Moting,90,18,19.387882,,84.2,20.3,90.0,38.8,From Free Kick,Open Play
+Bayern Munich,Jean-Eric Maxim Choupo-Moting,2,Harry Kane,90,20,12.596031,,90.1,39.5,102.2,43.0,From Free Kick,Open Play
+Bayern Munich,Harry Kane,2,Raphaël Adelino José Guerreiro,90,22,24.04683,Out,99.9,46.2,120.0,59.4,From Free Kick,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,2,Adam Hložek,90,53,62.26026,Incomplete,7.0,35.4,67.3,19.9,From Goal Kick,Goal Kick
+Bayern Munich,Eric Dier,2,Leroy Sané,90,57,10.212248,Incomplete,52.8,60.2,63.0,59.7,From Goal Kick,Recovery
+Bayer Leverkusen,Gustavo Adolfo Puerta Molano,2,Jonas Hofmann,90,59,7.48131,,62.6,14.1,63.7,6.7,From Goal Kick,Open Play
+Bayer Leverkusen,Jonas Hofmann,2,Edmond Fayçal Tapsoba,90,59,32.097507,,64.1,3.8,33.6,13.8,From Goal Kick,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Lukáš Hrádecký,91,3,23.740683,,30.0,17.3,10.9,31.4,From Goal Kick,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,2,Adam Hložek,91,5,49.860607,Incomplete,10.9,31.4,57.7,14.2,From Goal Kick,Open Play
+Bayern Munich,Eric Dier,2,Leroy Sané,91,9,6.7675695,Incomplete,62.4,65.9,68.8,68.1,From Goal Kick,Recovery
+Bayer Leverkusen,Jonas Hofmann,2,Adam Hložek,91,39,57.119263,,62.7,4.5,119.6,9.5,From Free Kick,Free Kick
+Bayern Munich,Manuel Neuer,2,Eric Dier,91,52,9.646243,,2.9,41.8,5.8,51.0,From Goal Kick,Goal Kick
+Bayern Munich,Eric Dier,2,Raphaël Adelino José Guerreiro,91,55,23.060139,,11.1,52.3,25.0,70.7,From Goal Kick,Open Play
+Bayern Munich,Raphaël Adelino José Guerreiro,2,Eric Dier,91,57,19.572685,,24.2,70.4,19.5,51.4,From Goal Kick,Open Play
+Bayern Munich,Eric Dier,2,Joshua Kimmich,92,3,23.629854,,36.7,50.9,43.6,28.3,From Goal Kick,Open Play
+Bayern Munich,Joshua Kimmich,2,Eric Dier,92,7,24.594309,,43.6,28.3,49.8,52.1,From Goal Kick,Open Play
+Bayern Munich,Eric Dier,2,,92,10,77.305435,Out,56.3,49.1,120.0,5.3,From Goal Kick,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,2,Jonas Hofmann,92,40,66.33446,Incomplete,7.0,40.0,66.9,11.5,From Goal Kick,Goal Kick
+Bayern Munich,Joshua Kimmich,2,Harry Kane,92,44,21.275808,,53.2,68.6,70.7,56.5,From Counter,Recovery
+Bayern Munich,Joshua Kimmich,2,Leroy Sané,92,51,17.888544,,62.4,54.6,65.6,37.0,From Free Kick,Free Kick
+Bayern Munich,Leroy Sané,2,Mathys Tel,92,55,26.518862,,69.6,26.2,84.7,4.4,From Free Kick,Open Play
+Bayern Munich,Mathys Tel,2,Leroy Sané,92,59,13.84052,,96.6,12.5,85.6,20.9,From Free Kick,Open Play
+Bayern Munich,Leroy Sané,2,Eric Dier,93,3,36.7271,,83.6,23.8,77.4,60.0,From Free Kick,Open Play
+Bayern Munich,Eric Dier,2,Raphaël Adelino José Guerreiro,93,7,22.99413,Out,84.7,61.7,100.4,78.5,From Free Kick,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,2,Adam Hložek,93,27,24.573563,Incomplete,32.2,0.1,53.7,12.0,From Throw In,Throw-in
+Bayern Munich,Eric Dier,2,Jean-Eric Maxim Choupo-Moting,93,28,13.946325,,66.4,68.1,75.1,57.2,Regular Play,Interception
+Bayern Munich,Joshua Kimmich,2,Leroy Sané,93,50,12.969194,,80.2,62.3,92.4,57.9,From Free Kick,Free Kick
+Bayern Munich,Leroy Sané,2,Joshua Kimmich,93,52,17.45623,Incomplete,92.4,57.9,109.0,52.5,From Free Kick,Open Play
+Bayern Munich,Manuel Neuer,2,Mathys Tel,93,59,52.04546,,63.7,57.2,102.4,22.4,From Free Kick,Open Play
+Bayern Munich,Mathys Tel,2,,94,2,0.8062258,Incomplete,101.0,22.0,101.7,22.4,From Free Kick,Open Play
+Bayern Munich,Joshua Kimmich,2,,94,25,39.048687,Incomplete,120.0,0.1,115.6,38.9,From Corner,Corner
+Bayer Leverkusen,Edmond Fayçal Tapsoba,2,Jeremie Frimpong,94,31,23.031282,,21.9,63.2,44.9,64.4,From Counter,Recovery

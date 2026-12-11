@@ -1,0 +1,52 @@
+﻿team,player,period,recipient,minute,second,pass_length,pass_outcome,start_x,start_y,end_x,end_y,play_pattern,pass_type,start_goal_distance,end_goal_distance,progression,required_progression,is_progressive,play_category
+Bayer Leverkusen,Robert Andrich,1,Florian Wirtz,0,42,13.24009,,55.9,9.1,60.8,21.4,Regular Play,Open Play,71.15911747625879,62.053202979378916,9.105914496879869,6.0,True,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Nathan Tella,2,31,21.137644,,47.1,28.1,64.9,39.5,Regular Play,Open Play,73.86487663294376,55.10226855584078,18.762608077102982,6.0,True,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Florian Wirtz,5,35,27.567009,,29.0,0.1,46.5,21.4,From Throw In,Throw-in,99.36302129061897,75.81695061132437,23.5460706792946,12.0,True,Dead Ball
+Bayer Leverkusen,Lukáš Hrádecký,1,Edmond Fayçal Tapsoba,5,56,16.36704,,15.4,41.9,28.2,52.1,Regular Play,Open Play,104.61725479097603,92.59400628550425,12.023248505471784,12.0,True,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Amine Adli,7,39,12.212289,,32.3,4.0,44.0,7.5,Regular Play,Interception,94.80131855623107,82.6574255587482,12.143892997482865,12.0,True,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Robert Andrich,7,51,23.04105,,28.2,54.3,42.2,36.0,Regular Play,Open Play,92.90710414171781,77.90275989976222,15.004344241955593,12.0,True,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Florian Wirtz,8,32,12.8514595,,86.8,80.0,98.8,75.4,From Throw In,Throw-in,51.98307416842525,41.262573841194154,10.720500327231093,3.0,True,Dead Ball
+Bayer Leverkusen,Josip Stanišić,1,Florian Wirtz,8,55,7.574299,,62.5,67.5,68.1,62.4,From Throw In,Open Play,63.73774391990981,56.527603876336386,7.210140043573425,3.0,True,Open Play
+Bayer Leverkusen,Nathan Tella,1,Amine Adli,10,14,13.780058,,84.0,40.1,92.3,29.1,Regular Play,Recovery,36.000138888620974,29.767431867730885,6.232707020890089,3.0,True,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Piero Martín Hincapié Reyna,12,42,57.208477,,6.0,42.3,46.0,1.4,From Goal Kick,Goal Kick,114.02319939380757,83.46232683073244,30.560872563075137,12.0,True,Dead Ball
+Bayer Leverkusen,Granit Xhaka,1,Amine Adli,13,15,30.621725,,23.6,10.5,52.1,21.7,From Goal Kick,Open Play,100.8127472098643,70.32282701939677,30.48992019046753,12.0,True,Open Play
+Bayer Leverkusen,Robert Andrich,1,Nathan Tella,14,21,9.314505,,80.8,61.8,89.8,64.2,From Throw In,Recovery,44.853985330179974,38.69987080081793,6.15411452936204,3.0,True,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Florian Wirtz,14,47,12.946815,,50.6,73.4,60.7,65.3,Regular Play,Open Play,77.0189587049838,64.4715441105609,12.547414594422904,6.0,True,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Nathan Tella,14,49,21.914606,,63.7,70.5,85.6,71.3,Regular Play,Open Play,64.0307738513287,46.50860135501819,17.52217249631051,3.0,True,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Amine Adli,17,5,33.68991,,18.6,68.8,51.2,60.3,Regular Play,Open Play,105.41062565035843,71.73234974542518,33.678275904933244,12.0,True,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Amine Adli,17,12,29.97082,,70.9,46.9,100.5,51.6,Regular Play,Open Play,49.5824565748814,22.689424849475582,26.893031725405816,3.0,True,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Robert Andrich,17,31,14.534098,,113.6,0.1,101.6,8.3,From Throw In,Throw-in,40.41002350902558,36.65310355208683,3.756919956938745,3.0,True,Dead Ball
+Bayer Leverkusen,Robert Andrich,1,Josip Stanišić,17,34,34.298687,,110.3,15.5,112.9,49.7,From Throw In,Open Play,26.350332066218826,12.020815280171307,14.329516786047519,3.0,True,Open Play
+Bayer Leverkusen,Amine Adli,1,Florian Wirtz,19,12,6.946222,,110.3,3.1,106.8,9.1,From Throw In,Open Play,38.15363678602605,33.60133925902359,4.552297527002459,3.0,True,Open Play
+Bayer Leverkusen,Florian Wirtz,1,Alejandro Grimaldo García,19,15,14.778701,,101.8,13.8,112.2,24.3,From Throw In,Open Play,31.90109715981568,17.53082998605599,14.37026717375969,3.0,True,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Amine Adli,19,47,31.645695,,28.2,1.4,54.5,19.0,Regular Play,Open Play,99.58513945363535,68.78408246098802,30.801056992647332,12.0,True,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Nathan Tella,21,52,13.505924,,18.2,73.6,31.7,74.0,Regular Play,Open Play,107.20167909132766,94.61971253391124,12.581966557416422,12.0,True,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Nathan Tella,22,3,53.29024,,68.8,15.7,108.0,51.8,Regular Play,Open Play,56.67389169626522,16.82973558912914,39.84415610713609,3.0,True,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Jonathan Tah,22,48,46.109108,,120.0,80.0,111.4,34.7,From Corner,Corner,40.0,10.101980003939817,29.898019996060185,3.0,True,Dead Ball
+Bayer Leverkusen,Alejandro Grimaldo García,1,Robert Andrich,23,33,31.771685,,120.0,0.1,114.0,31.3,From Corner,Corner,39.9,10.568348972285122,29.331651027714877,3.0,True,Dead Ball
+Bayer Leverkusen,Granit Xhaka,1,Florian Wirtz,24,57,20.550669,,72.9,54.2,91.7,62.5,From Free Kick,Open Play,49.19400369963802,36.1543911579216,13.039612541716416,3.0,True,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Florian Wirtz,26,37,21.333776,,25.9,62.1,47.2,60.9,From Keeper,Open Play,96.66033312584847,75.74067599381458,20.91965713203389,12.0,True,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Amine Adli,28,21,61.39422,,13.5,12.4,74.8,9.0,From Free Kick,Free Kick,110.01822576282531,54.80912332814675,55.20910243467856,6.0,True,Dead Ball
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Granit Xhaka,28,52,7.2945185,,62.7,42.5,66.2,36.1,Regular Play,Open Play,57.354511592376056,53.941171659503276,3.4133399328727805,3.0,True,Open Play
+Bayer Leverkusen,Robert Andrich,1,Alejandro Grimaldo García,30,54,8.944272,,65.6,22.2,73.6,18.2,From Throw In,Open Play,57.23809919974632,51.2659731205797,5.972126079166621,3.0,True,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Nathan Tella,31,13,10.846659,,85.8,78.0,92.9,69.8,Regular Play,Open Play,51.1237713788801,40.279647466183214,10.844123912696887,3.0,True,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Amine Adli,35,5,7.283543,,69.8,80.0,74.9,74.8,From Throw In,Throw-in,64.187537731245,56.9653403395433,7.222197391701698,3.0,True,Dead Ball
+Bayer Leverkusen,Josip Stanišić,1,Florian Wirtz,35,6,10.878419,,70.7,78.7,74.2,68.4,From Throw In,Open Play,62.67519445522287,53.890629983328274,8.784564471894598,3.0,True,Open Play
+Bayer Leverkusen,Nathan Tella,1,Florian Wirtz,35,16,5.7688823,,85.8,63.7,89.0,58.9,Regular Play,Recovery,41.60925377845655,36.30716182793692,5.302091950519625,3.0,True,Open Play
+Bayer Leverkusen,Edmond Fayçal Tapsoba,1,Amine Adli,36,13,10.012492,,108.7,31.8,109.2,41.8,From Free Kick,Recovery,13.961733416735902,10.948972554536793,3.0127608621991087,3.0,True,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Piero Martín Hincapié Reyna,38,42,23.259623,,83.6,13.7,106.2,8.2,From Throw In,Open Play,44.90712638323678,34.665256381570295,10.241870001666484,3.0,True,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Florian Wirtz,38,47,7.1175838,,97.9,17.5,98.4,24.6,From Throw In,Open Play,31.53823076838648,26.527721349561855,5.0105094188246255,3.0,True,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Florian Wirtz,39,8,11.901681,,48.8,24.8,60.7,24.6,From Throw In,Open Play,72.80439547170212,61.267038446459935,11.537357025242187,6.0,True,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Alejandro Grimaldo García,39,11,18.469435,,49.0,22.8,67.4,21.2,From Throw In,Open Play,73.05367889435823,55.85875043357128,17.194928460786947,6.0,True,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Piero Martín Hincapié Reyna,39,16,8.109871,,59.1,3.0,67.2,2.6,From Throw In,Open Play,71.25875384821151,64.70394114735207,6.5548127008594435,6.0,True,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Florian Wirtz,39,37,20.634438,,20.2,19.7,40.5,16.0,From Throw In,Open Play,101.84365468697595,83.04366321399846,18.799991472977496,12.0,True,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Robert Andrich,39,41,24.629251,,37.0,33.0,50.8,53.4,From Throw In,Open Play,83.2946576918352,70.48545949343028,12.809198198404914,12.0,True,Open Play
+Bayer Leverkusen,Robert Andrich,1,Josip Stanišić,39,43,25.10717,,57.4,55.8,75.5,73.2,From Throw In,Open Play,64.5631473830079,55.52017651268771,9.04297087032019,6.0,True,Open Play
+Bayer Leverkusen,Josip Stanišić,1,Nathan Tella,39,45,27.238943,,75.8,73.2,102.8,69.6,From Throw In,Open Play,55.28001447177814,34.23448553724737,21.045528934530765,3.0,True,Open Play
+Bayer Leverkusen,Granit Xhaka,1,Amine Adli,41,26,32.966194,,36.8,66.9,69.4,71.8,Regular Play,Open Play,87.44055123339514,59.762864723839996,27.677686509555144,6.0,True,Open Play
+Bayer Leverkusen,Lukáš Hrádecký,1,Amine Adli,43,1,68.895935,,6.0,42.7,73.6,56.0,From Goal Kick,Goal Kick,114.03196920162345,49.0811572805695,64.95081192105395,6.0,True,Dead Ball
+Bayer Leverkusen,Granit Xhaka,1,Florian Wirtz,44,26,23.306007,,55.2,18.6,75.8,7.7,Regular Play,Open Play,68.24221567329127,54.744223439555704,13.497992233735566,6.0,True,Open Play
+Bayer Leverkusen,Amine Adli,1,Florian Wirtz,44,42,11.011357,,98.1,2.4,107.2,8.6,Regular Play,Open Play,43.512871658855154,33.90870094828169,9.604170710573463,3.0,True,Open Play
+Bayer Leverkusen,Jonathan Tah,1,Robert Andrich,45,28,6.797794,,61.9,4.4,64.9,10.5,Regular Play,Recovery,68.13934252691318,62.500079999948795,5.639262526964387,3.0,True,Open Play
+Bayer Leverkusen,Alejandro Grimaldo García,1,Nathan Tella,46,10,28.67002,,36.4,15.7,64.3,9.1,Regular Play,Recovery,87.06003675625229,63.696938701950195,23.363098054302093,6.0,True,Open Play
+Bayer Leverkusen,Piero Martín Hincapié Reyna,1,Nathan Tella,46,44,44.853985,,61.4,5.8,106.2,8.0,From Free Kick,Free Kick,67.84983419287036,34.84881633570931,33.00101785716105,3.0,True,Dead Ball

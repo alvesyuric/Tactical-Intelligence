@@ -2,9 +2,7 @@
 
 ## About
 
-Tactical Intelligence is a football analytics
-project focused on tactical behavior analysis
-using data science and software engineering.
+Tactical Intelligence is a football analytics project focused on tactical behavior analysis using data science and software engineering.
 
 ## Main Objectives
 
@@ -20,11 +18,54 @@ using data science and software engineering.
 - Python
 - Pandas
 - NumPy
+- Matplotlib
+- mplsoccer
 - SQL
 - PostgreSQL
 - Scikit-learn
 - FastAPI
 - Git
+
+## Getting Started
+
+Create and activate a virtual environment, then install the dependencies.
+
+```bash
+python -m venv .venv
+
+# Windows (PowerShell)
+.venv\Scripts\Activate.ps1
+
+# Linux / macOS
+source .venv/bin/activate
+
+pip install -r requirements.txt
+```
+
+Event data is expected at `data/raw/events_<match_id>.json` (StatsBomb Open Data). Generated files are written to `data/processed/`. Both folders are ignored by Git because they can be reproduced by the scripts.
+
+Run the scripts from the project root, for example `python src/analytics/analyze_passes.py`. The commands for each module are listed in its section below.
+
+## Conventions
+
+- **Coordinates:** StatsBomb's 120 × 80 system. Event coordinates are normalized so that the team performing the action always attacks toward x = 120, so no flipping is needed between halves.
+- **Left and right:** for the team attacking toward x = 120, lower y is the left side and higher y is the right side. In plots, y = 0 is at the top.
+- **Completed pass:** a pass with no recorded outcome.
+
+## Project Structure
+
+Scripts in `src/analytics/`:
+
+| Script | Purpose |
+|---|---|
+| `analyze_passes.py` | Extracts passes from the raw events and saves them as a CSV, including the pass type |
+| `visualize_pass_network.py` | Pass network with direction arrows, nodes sized by involvement and a minimum-passes filter |
+| `analyze_progressive_passes.py` | Classifies progressive passes and ranks players |
+| `visualize_progressive_passes.py` | Map of progressive passes, open play and set pieces |
+| `analyze_progression_corridors.py` | Progression by pitch corridor (left, central, right) |
+| `visualize_progression_corridors.py` | Corridor map with a summary panel |
+| `compare_progression_metrics.py` | Sensitivity check: distance to goal vs. advance along the x-axis |
+| `inspect_pass_columns.py`, `inspect_pass_types.py`, `inspect_attack_direction.py` | Data inspection helpers |
 
 ## Progressive Pass Analysis
 
@@ -34,7 +75,7 @@ A module that identifies passes that significantly advance the ball toward the o
 
 ### Adopted Definition
 
-A completed pass is considered **progressive** when it reduces the distance to the center of the opponent's goal, located at point (120, 40) in StatsBomb's 120 × 80 coordinate system, by at least the following amount:
+A completed pass is considered **progressive** when it reduces the distance to the center of the opponent's goal, located at point (120, 40), by at least the following amount:
 
 | Pass origin and destination | Minimum distance reduction |
 |---|---|
@@ -61,7 +102,7 @@ Of the 51 progressive passes, 10 came from set pieces.
 
 - Only one match and one half have been analyzed: differences between players are small and do not support conclusions about playing style.
 - Distance is measured to the center of the goal and does not account for opposing defensive lines.
-- Short passes near the goal line may be classified as progressive due to the 3-unit threshold; this criterion will be reviewed.
+- Short passes near the goal line or the edge of the area can be classified as progressive because of the 3-unit threshold; this criterion will be reviewed.
 
 ### How to Run
 
@@ -70,6 +111,7 @@ python src/analytics/analyze_passes.py
 python src/analytics/analyze_progressive_passes.py
 python src/analytics/visualize_progressive_passes.py
 ```
+
 ## Progression by Corridor
 
 Shows where the team advanced the ball and where it went. Example: Bayer Leverkusen, first half against Bayern Munich (match 3895232).
@@ -78,16 +120,16 @@ Shows where the team advanced the ball and where it went. Example: Bayer Leverku
 
 ### Adopted Definition
 
-- **Corridors:** The pitch width (80 units, y-axis) is divided into three equal zones of 26.7 units each. For the team attacking toward x = 120, lower y represents the left side and higher y represents the right side.
-- **Origin and destination:** Each progressive pass is assigned to the corridor where it started and the corridor where it ended.
-- **Scope:** Only progressive passes from open play are included. Set pieces are excluded.
+- **Corridors:** the pitch width (80 units, y-axis) is divided into three equal zones of 26.7 units each: left, central and right.
+- **Origin and destination:** each progressive pass is assigned to the corridor where it started and the corridor where it ended.
+- **Scope:** only progressive passes from open play are included. Set pieces are excluded.
 - The progressive pass rule is the same as the one described in the previous section.
 
 ### Results of the Analyzed Match
 
 By origin corridor:
 
-| Corridor | Completed Passes | Progressive Passes | Rate | Share of Total Progression |
+| Corridor | Completed passes | Progressive passes | Rate | Share of total progression |
 |---|---:|---:|---:|---:|
 | Left | 90 | 19 | 21.1% | 48.2% |
 | Central | 53 | 7 | 13.2% | 14.2% |
@@ -103,20 +145,45 @@ Origin (rows) × destination (columns):
 
 37 of the 41 progressive passes (90.2%) ended in the same corridor where they started.
 
+### Metric Comparison: Distance vs. Advance Along the X-Axis
+
+The progression rule measures distance to the center of the goal. A pass that starts wide and moves inward therefore gets credit for its lateral component, while a central pass only gets credit for moving forward. To test how much this affects the corridor comparison, the same thresholds (12, 6 and 3 units) were applied to the pure advance along the x-axis (`end_x - start_x`) for all 201 open-play completed passes.
+
+| Corridor | Completed passes | Distance-based progressive | Rate | X-advance progressive | Rate |
+|---|---:|---:|---:|---:|---:|
+| Left | 90 | 19 | 21.1% | 22 | 24.4% |
+| Central | 53 | 7 | 13.2% | 9 | 17.0% |
+| Right | 58 | 15 | 25.9% | 16 | 27.6% |
+
+- **Agreement:** 35 passes are progressive under both criteria, 6 only by distance and 12 only by x-advance.
+- **Central vs. wide corridors:** the central corridor stays below the wide corridors under both criteria. Combined wide corridors reach 23.0% (distance) and 25.7% (x-advance), against 13.2% and 17.0% for the central corridor. The gap shrinks from 9.8 to 8.7 percentage points, so the geometric effect exists but is small.
+- **Where the disagreement is:** 5 of the 6 distance-only passes start in the left corridor, 1 in the central corridor and none in the right corridor. The right corridor is the most consistent: 15 of its 16 x-advance passes are also distance-based progressive passes.
+- **Distance-only passes:** several are borderline cases (for example, an advance of 11.7 units against a 12-unit threshold) and one is a low pass into the penalty area that a pure x-advance rule would miss. The distance-based rule remains the main metric; the x-advance version is used only as a sensitivity check.
+
+The central corridor produced 9 x-advance progressive passes from 53 completed passes, against roughly 13.6 expected at the wide-corridor rate. With this sample size the difference is not conclusive.
+
 ### Limitations
 
-- **Single match and single half:** With 41 passes distributed across three corridors, the percentages are unstable and describe this particular match rather than an established team pattern.
-- **Progression measurement:** Progression is measured as a reduction in distance to the center of the goal. Passes originating in wide corridors and moving diagonally inward receive credit for their lateral component, whereas central passes benefit only from forward advancement. Some of the apparent advantage of the wide corridors may therefore be an artifact of the metric.
-- **Rigid corridor boundaries:** The boundaries between corridors are fixed at 26.7 and 53.3. Passes ending near these boundaries may be classified differently with small positional variations.
+- **Single match and single half:** with 41 passes distributed across three corridors, the percentages are unstable and describe this particular match rather than an established team pattern.
+- **Progression measurement:** the distance-based metric favors wide passes that move diagonally inward. The comparison above suggests this effect is small in this match, but it is not zero.
+- **Rigid corridor boundaries:** the boundaries are fixed at 26.7 and 53.3 units. Passes ending near them can be classified differently with small positional variations, which affects the count of passes that change corridor.
 
 ### How to Run
 
 ```bash
 python src/analytics/analyze_progression_corridors.py
 python src/analytics/visualize_progression_corridors.py
+python src/analytics/compare_progression_metrics.py
 ```
 
-### Data Source
+## Roadmap
+
+- Review the 3-unit threshold in the attacking half.
+- Analyze the passes that advance along the x-axis but move away from the center of the goal.
+- Extend the analysis to more matches and to the second half.
+- Study progression links between players.
+
+## Data Source
 
 Open data provided by [StatsBomb](https://github.com/statsbomb/open-data). The license requires attribution to StatsBomb as the data source in published work; check the current terms before distribution.
 

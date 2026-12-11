@@ -70,6 +70,51 @@ python src/analytics/analyze_passes.py
 python src/analytics/analyze_progressive_passes.py
 python src/analytics/visualize_progressive_passes.py
 ```
+## Progression by Corridor
+
+Shows where the team advanced the ball and where it went. Example: Bayer Leverkusen, first half against Bayern Munich (match 3895232).
+
+![Progression by Corridor Map](docs/images/progression_corridor_map_3895232.png)
+
+### Adopted Definition
+
+- **Corridors:** The pitch width (80 units, y-axis) is divided into three equal zones of 26.7 units each. For the team attacking toward x = 120, lower y represents the left side and higher y represents the right side.
+- **Origin and destination:** Each progressive pass is assigned to the corridor where it started and the corridor where it ended.
+- **Scope:** Only progressive passes from open play are included. Set pieces are excluded.
+- The progressive pass rule is the same as the one described in the previous section.
+
+### Results of the Analyzed Match
+
+By origin corridor:
+
+| Corridor | Completed Passes | Progressive Passes | Rate | Share of Total Progression |
+|---|---:|---:|---:|---:|
+| Left | 90 | 19 | 21.1% | 48.2% |
+| Central | 53 | 7 | 13.2% | 14.2% |
+| Right | 58 | 15 | 25.9% | 37.7% |
+
+Origin (rows) × destination (columns):
+
+| | Left | Central | Right |
+|---|---:|---:|---:|
+| Left | 17 | 2 | 0 |
+| Central | 0 | 6 | 1 |
+| Right | 0 | 1 | 14 |
+
+37 of the 41 progressive passes (90.2%) ended in the same corridor where they started.
+
+### Limitations
+
+- **Single match and single half:** With 41 passes distributed across three corridors, the percentages are unstable and describe this particular match rather than an established team pattern.
+- **Progression measurement:** Progression is measured as a reduction in distance to the center of the goal. Passes originating in wide corridors and moving diagonally inward receive credit for their lateral component, whereas central passes benefit only from forward advancement. Some of the apparent advantage of the wide corridors may therefore be an artifact of the metric.
+- **Rigid corridor boundaries:** The boundaries between corridors are fixed at 26.7 and 53.3. Passes ending near these boundaries may be classified differently with small positional variations.
+
+### How to Run
+
+```bash
+python src/analytics/analyze_progression_corridors.py
+python src/analytics/visualize_progression_corridors.py
+```
 
 ### Data Source
 
